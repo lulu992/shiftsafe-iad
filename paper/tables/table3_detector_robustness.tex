@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Detector robustness under RobustAD visual shifts. Values are mean $\pm$ sample standard deviation across the five fixed seeds and are reported in percent. Target is the mean image AUROC across named target shifts. ARD is the RobustAD Average Relative Drop (equation~\eqref{eq:ard}), the mean AUROC loss per target shift in percentage points, not divided by the source AUROC; values closer to zero indicate less degradation. Benchmark-reported values use Anomalib's normalized and clipped scores; raw-score values use the scores that calibration receives. The two differ only for EfficientAD-S, where post-processing changes the source AUROC as well (for example 82.5 against 84.6 on metal parts) and the largest target change comes from clipping ties under the first metal-part background change (section~\ref{sec:score-audit}).}
+\label{tab:detector-robustness}
+\begin{tabular}{@{}lllll lll@{}}
+\toprule
+ & & \multicolumn{3}{c}{Benchmark-reported} & \multicolumn{3}{c}{Raw score} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Detector & Category & Source & Target & ARD & Source & Target & ARD \\
+\midrule
+EfficientAD-S & Metal parts & $82.5 \pm 3.4$ & $57.4 \pm 1.3$ & $-25.1 \pm 3.6$ & $84.6 \pm 2.1$ & $55.3 \pm 1.9$ & $-29.3 \pm 1.1$ \\
+EfficientAD-S & PCB & $100.0 \pm 0.0$ & $65.7 \pm 4.1$ & $-34.3 \pm 4.1$ & $100.0 \pm 0.0$ & $66.0 \pm 4.2$ & $-34.0 \pm 4.2$ \\
+EfficientAD-S & Piled bags & $99.9 \pm 0.1$ & $53.1 \pm 0.5$ & $-46.9 \pm 0.5$ & $100.0 \pm 0.0$ & $53.9 \pm 0.5$ & $-46.1 \pm 0.5$ \\
+\midrule
+PatchCore & Metal parts & $87.6 \pm 0.5$ & $73.6 \pm 0.5$ & $-15.8 \pm 0.6$ & $87.6 \pm 0.5$ & $73.6 \pm 0.5$ & $-15.8 \pm 0.6$ \\
+PatchCore & PCB & $99.2 \pm 0.0$ & $54.3 \pm 1.3$ & $-44.9 \pm 1.3$ & $99.2 \pm 0.0$ & $54.3 \pm 1.3$ & $-44.9 \pm 1.3$ \\
+PatchCore & Piled bags & $98.5 \pm 0.2$ & $76.1 \pm 0.6$ & $-22.5 \pm 0.6$ & $98.5 \pm 0.2$ & $76.1 \pm 0.6$ & $-22.5 \pm 0.6$ \\
+\bottomrule
+\end{tabular}
+\end{table}

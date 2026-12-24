@@ -1,0 +1,96 @@
+{
+  "artifact_type": "external_validation_pilot",
+  "status": "complete",
+  "run_id": "efficientad_s-aebad-s-seed42-v20-steps5000",
+  "started_at": "2026-07-19T22:10:27.381411+00:00",
+  "command": "scripts/run_aebad_s_baseline.py --detector efficientad_s --dataset-root /workspace/datasets/AeBAD --imagenette-root /workspace/datasets/imagenette2 --output-root /workspace/shiftsafe-runs/aebad-s --seed 42 --max-steps 5000 --conditions same background illumination view --num-workers 4",
+  "worker_hostname": "remote-worker",
+  "pid": 758193,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "anomalib": "2.4.2",
+  "project_commit": null,
+  "project_tree_sha256": "247d857b0110ab7d81fddaa8a51af9acb2a3df85d38dfcb1515d0748610d7273",
+  "dataset_id": "aebad_s",
+  "dataset_manifest": {
+    "archive_format": "zip",
+    "archive_name": "AeBAD.zip",
+    "archive_retained": false,
+    "archive_sha256": "c643b5e956acdf5949cceab0b495b86be846cda198c01c05666207b81b450080",
+    "archive_size_bytes": 1616195913,
+    "artifact_type": "dataset_provisioning_manifest",
+    "content_root": "/workspace/datasets/AeBAD/content",
+    "dataset_id": "aebad",
+    "extracted_file_count": 7344,
+    "extracted_size_bytes": 1696716623,
+    "official_source_page": "https://github.com/zhangzilongc/MMR",
+    "provisioned_at": "2026-07-19T21:51:22.323494+00:00",
+    "status": "complete"
+  },
+  "dataset_clean_view": "/workspace/datasets/AeBAD/clean-aebad-s/AeBAD_S",
+  "detector": "efficientad_s",
+  "conditions": [
+    "same",
+    "background",
+    "illumination",
+    "view"
+  ],
+  "seed": 42,
+  "val_split_mode": "from_train",
+  "val_split_ratio": 0.2,
+  "max_steps": 5000,
+  "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1",
+  "scores_file_score_space": "raw_pre_postprocessor_pred_score",
+  "results": [
+    {
+      "condition": "same",
+      "test_seconds": 23.942,
+      "num_images": 689,
+      "metrics": [
+        {
+          "image_AUROC": 0.4704461693763733
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000/scores/condition-same.jsonl"
+    },
+    {
+      "condition": "background",
+      "test_seconds": 10.882,
+      "num_images": 305,
+      "metrics": [
+        {
+          "image_AUROC": 0.317889004945755
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000/scores/condition-background.jsonl"
+    },
+    {
+      "condition": "illumination",
+      "test_seconds": 10.028,
+      "num_images": 273,
+      "metrics": [
+        {
+          "image_AUROC": 0.3866666853427887
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000/scores/condition-illumination.jsonl"
+    },
+    {
+      "condition": "view",
+      "test_seconds": 13.497,
+      "num_images": 372,
+      "metrics": [
+        {
+          "image_AUROC": 0.41746893525123596
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000/scores/condition-view.jsonl"
+    }
+  ],
+  "completed_at": "2026-07-19T22:16:55.365609+00:00",
+  "elapsed_seconds": 387.984,
+  "training_seconds": 270.668,
+  "peak_memory_mib": 383.62,
+  "checkpoint": "/workspace/shiftsafe-runs/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000/checkpoints/final.ckpt"
+}

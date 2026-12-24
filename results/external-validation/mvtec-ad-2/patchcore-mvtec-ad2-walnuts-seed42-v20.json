@@ -1,0 +1,57 @@
+{
+  "artifact_type": "external_validation_pilot",
+  "status": "complete",
+  "run_id": "patchcore-mvtec-ad2-walnuts-seed42-v20",
+  "started_at": "2026-07-19T22:25:48.237554+00:00",
+  "command": "scripts/run_mvtec_ad2_baseline.py --detector patchcore --dataset-root /workspace/datasets/MVTec-AD-2 --output-root /workspace/shiftsafe-runs/mvtec-ad-2 --seed 42 --num-workers 4",
+  "worker_hostname": "remote-worker",
+  "pid": 763744,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "anomalib": "2.4.2",
+  "project_commit": null,
+  "project_tree_sha256": "3b8ce98475c64c478f2bb18a3ad4bb9b81739f646890e962a5b31c7063a0ad92",
+  "dataset_id": "mvtec_ad_2",
+  "dataset_manifest": {
+    "archive_format": "tar",
+    "archive_name": "mvtec_ad_2.tar.gz",
+    "archive_retained": false,
+    "archive_sha256": "c0ded99ef32bfc8e352d52beb44515e5b292b8598cb963aadfa91ca0763505e4",
+    "archive_size_bytes": 32739596982,
+    "artifact_type": "dataset_provisioning_manifest",
+    "content_root": "/workspace/datasets/MVTec-AD-2/content",
+    "dataset_id": "mvtec_ad_2",
+    "extracted_file_count": 8711,
+    "extracted_size_bytes": 32743700457,
+    "official_source_page": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2",
+    "provisioned_at": "2026-07-19T22:01:46.994913+00:00",
+    "status": "complete"
+  },
+  "detector": "patchcore",
+  "category": "walnuts",
+  "seed": 42,
+  "val_split_mode": "from_train",
+  "val_split_ratio": 0.2,
+  "max_steps": null,
+  "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1",
+  "scores_file_score_space": "raw_pre_postprocessor_pred_score",
+  "results": [
+    {
+      "split": "test_public",
+      "test_seconds": 9.024,
+      "num_images": 150,
+      "metrics": [
+        {
+          "image_AUROC": 0.8298147916793823
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/mvtec-ad-2/patchcore-mvtec-ad2-walnuts-seed42-v20/scores/test-public.jsonl"
+    }
+  ],
+  "completed_at": "2026-07-19T22:27:13.749844+00:00",
+  "elapsed_seconds": 85.512,
+  "training_seconds": 73.646,
+  "peak_memory_mib": 4249.03,
+  "checkpoint": "/workspace/shiftsafe-runs/mvtec-ad-2/patchcore-mvtec-ad2-walnuts-seed42-v20/checkpoints/final.ckpt"
+}

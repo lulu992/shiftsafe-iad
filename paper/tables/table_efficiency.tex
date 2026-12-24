@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Efficiency endpoints of the detector runs (one GPU each) and of one complete calibration audit. Training time is the median with the range over runs in parentheses; evaluation covers testing every domain and exporting scores and embeddings. Several EfficientAD-S runs shared an A100 with up to three others, so their times are upper bounds for a dedicated GPU. GPU-hours sum the wall-clock time of all runs of a row. The audit row is the CPU time for all seven metal-part domains of one seed with 256 randomization repetitions.}
+\label{tab:efficiency}
+\begin{tabular}{@{}llrlrrrr@{}}
+\toprule
+Benchmark & Detector & Runs & GPU & Training (min) & Evaluation & Peak GPU & GPU-hours \\
+ & & & & & (min) & memory (GiB) & \\
+\midrule
+RobustAD & EfficientAD-S & 15 & A100 & 135 (84--244) & 1.2 & 0.97 & 37.3 \\
+ & PatchCore & 15 & L40S & 0.3 (0.3--0.4) & 1.9 & 1.78 & 0.5 \\
+AeBAD-S & EfficientAD-S & 3 & A100 & 129 (129--130) & 2.4 & 1.69 & 6.7 \\
+ & PatchCore & 3 & L40S & 2.2 (2.2--2.3) & 3.8 & 4.98 & 0.3 \\
+\midrule
+\multicolumn{8}{@{}p{0.97\textwidth}@{}}{Calibration audit of one complete run on four CPU cores, no GPU: 33\,s (EfficientAD-S), 45\,s (PatchCore), at most 249\,MiB memory.} \\
+\bottomrule
+\end{tabular}
+\end{table}

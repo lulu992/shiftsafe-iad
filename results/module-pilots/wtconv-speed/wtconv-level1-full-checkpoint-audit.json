@@ -1,0 +1,11 @@
+{
+  "artifact_type": "wtconv_checkpoint_audit",
+  "status": "complete",
+  "checkpoint": "/workspace/shiftsafe-runs/module-pilot/efficientad-s-wtconv_conv3-metal_parts-seed42-v20-qtrain/checkpoints/final.ckpt",
+  "global_step": 70000,
+  "residual_scale_key": "model.student.conv3.residual_scale",
+  "residual_scale": -0.39547815918922424,
+  "residual_branch_active": true,
+  "wavelet_state_tensor_count": 5,
+  "wavelet_state_l2": 27.812477111816406
+}

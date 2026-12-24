@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\small
+\caption{External image AUROC (\%). AeBAD-S runs the complete RobustAD pipeline, including detector training with the same budgets (EfficientAD-S 70,000 steps), score export, calibration, and review routing; values are mean $\pm$ sample standard deviation over seeds 42, 123, and 2026, and Same is the source-condition test split. MVTec AD 2 is a seed-42 PatchCore pilot on public-test labels only (private-test labels remain on the official server) and does not apply calibration or review routing. A dash marks a configuration that was not run.}
+\label{tab:external-validation-pilots}
+\smallskip
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Dataset & Condition or category & Test & PatchCore & EfficientAD-S \\
+ & & images & & \\
+\midrule
+AeBAD-S & Same & 689 & $66.0 \pm 0.7$ & $65.3 \pm 1.7$ \\
+ & Background & 305 & $71.3 \pm 0.7$ & $30.7 \pm 1.1$ \\
+ & Illumination & 273 & $65.4 \pm 0.9$ & $55.9 \pm 3.7$ \\
+ & View & 372 & $62.9 \pm 0.7$ & $61.3 \pm 0.7$ \\
+\addlinespace
+MVTec AD 2 (public test) & Can & 162 & 46.3 & \textemdash \\
+ & Fabric & 156 & 63.2 & \textemdash \\
+ & Fruit jelly & 80 & 88.7 & \textemdash \\
+ & Rice & 132 & 52.1 & \textemdash \\
+ & Sheet metal & 114 & 76.2 & \textemdash \\
+ & Vial & 140 & 87.9 & \textemdash \\
+ & Wall plugs & 150 & 47.6 & \textemdash \\
+ & Walnuts & 150 & 83.0 & \textemdash \\
+\bottomrule
+\end{tabular}
+\end{table}

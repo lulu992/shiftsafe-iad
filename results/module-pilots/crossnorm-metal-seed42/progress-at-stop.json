@@ -1,0 +1,8 @@
+{
+  "global_step": 2000,
+  "max_steps": 70000,
+  "fraction_complete": 0.02857142857142857,
+  "elapsed_seconds": 288.567,
+  "estimated_remaining_seconds": 9811.284,
+  "updated_at": "2026-07-18T17:23:15.002612+00:00"
+}

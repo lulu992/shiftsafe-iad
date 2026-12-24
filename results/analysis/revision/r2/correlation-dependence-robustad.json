@@ -1,0 +1,54 @@
+{
+  "pair_level": {
+    "spearman_domain_auc_vs_n_min": 0.9476241076675408,
+    "spearman_n_min_vs_resolution_coverage": -0.8854465724604512,
+    "spearman_n_min_vs_randomized_gated_coverage": -0.2688031160152955,
+    "spearman_domain_auc_vs_resolution_coverage": -0.9494845942752445
+  },
+  "n_pairs": 160,
+  "n_groups": 32,
+  "group_level": {
+    "auc_vs_nmin": 0.9922969187675071,
+    "nmin_vs_resolution_coverage": -0.9915966386554623
+  },
+  "per_seed": {
+    "123": {
+      "pairs": 32,
+      "auc_vs_nmin": 0.992997198879552,
+      "nmin_vs_resolution_coverage": -0.9153484270399932
+    },
+    "2026": {
+      "pairs": 32,
+      "auc_vs_nmin": 0.8760504201680672,
+      "nmin_vs_resolution_coverage": -0.7862846707690148
+    },
+    "42": {
+      "pairs": 32,
+      "auc_vs_nmin": 0.8802521008403362,
+      "nmin_vs_resolution_coverage": -0.8696568358199835
+    },
+    "7": {
+      "pairs": 32,
+      "auc_vs_nmin": 0.9922969187675071,
+      "nmin_vs_resolution_coverage": -0.9239030852366286
+    },
+    "99": {
+      "pairs": 32,
+      "auc_vs_nmin": 0.9957983193277311,
+      "nmin_vs_resolution_coverage": -0.9298541518082011
+    }
+  },
+  "group_cluster_bootstrap_95": {
+    "auc_vs_nmin": [
+      0.8400093107093825,
+      0.9974636467344957
+    ],
+    "nmin_vs_resolution_coverage": [
+      -0.9956324181198741,
+      -0.6895039891415853
+    ],
+    "replicates": 10000,
+    "seed": 20260719,
+    "cluster": "detector-category-shift group"
+  }
+}

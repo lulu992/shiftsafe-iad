@@ -1,0 +1,1860 @@
+{
+  "artifact_type": "repeated_experiment_analysis",
+  "bootstrap": {
+    "repeats": 10000,
+    "seed": 20260719,
+    "detector_resampling_unit": "seed",
+    "calibration_resampling_units": [
+      "seed",
+      "shift_within_seed"
+    ]
+  },
+  "detector_runs": [
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-metal_parts-seed123-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed123-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "seed": 123,
+      "source_image_auroc": 0.7967320084571838,
+      "target_by_shift": {
+        "1": 0.6664583683013916,
+        "2": 0.5684374570846558,
+        "3": 0.7208333015441895,
+        "4": 0.34177082777023315,
+        "5": 0.5,
+        "6": 0.6152083277702332
+      },
+      "target_mean_image_auroc": 0.5687847137451172,
+      "target_worst_image_auroc": 0.34177082777023315,
+      "robustad_ard": -0.22794729471206665,
+      "training_seconds": 8636.943,
+      "peak_memory_mib": 955.42
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-metal_parts-seed2026-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed2026-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "seed": 2026,
+      "source_image_auroc": 0.8104575276374817,
+      "target_by_shift": {
+        "1": 0.6927083134651184,
+        "2": 0.5582292079925537,
+        "3": 0.6866666078567505,
+        "4": 0.3202083110809326,
+        "5": 0.5,
+        "6": 0.6116666793823242
+      },
+      "target_mean_image_auroc": 0.5615798532962799,
+      "target_worst_image_auroc": 0.3202083110809326,
+      "robustad_ard": -0.24887767434120178,
+      "training_seconds": 8027.871,
+      "peak_memory_mib": 954.95
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-metal_parts-seed42-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed42-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "seed": 42,
+      "source_image_auroc": 0.8232026100158691,
+      "target_by_shift": {
+        "1": 0.706041693687439,
+        "2": 0.6113020777702332,
+        "3": 0.7472916841506958,
+        "4": 0.3621875047683716,
+        "5": 0.5,
+        "6": 0.6156249642372131
+      },
+      "target_mean_image_auroc": 0.5904079874356588,
+      "target_worst_image_auroc": 0.3621875047683716,
+      "robustad_ard": -0.23279462258021036,
+      "training_seconds": 3409.641,
+      "peak_memory_mib": 955.27
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-pcb-seed123-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed123-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "seed": 123,
+      "source_image_auroc": 0.9997777938842773,
+      "target_by_shift": {
+        "1": 0.46004635095596313,
+        "2": 0.5686805248260498,
+        "3": 0.7727083563804626,
+        "4": 0.7091666460037231,
+        "5": 0.6976041793823242
+      },
+      "target_mean_image_auroc": 0.6416412115097045,
+      "target_worst_image_auroc": 0.46004635095596313,
+      "robustad_ard": -0.35813658237457274,
+      "training_seconds": 9349.856,
+      "peak_memory_mib": 988.68
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-pcb-seed2026-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed2026-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "seed": 2026,
+      "source_image_auroc": 1.0,
+      "target_by_shift": {
+        "1": 0.4466204047203064,
+        "2": 0.5559722781181335,
+        "3": 0.8220833539962769,
+        "4": 0.7807291746139526,
+        "5": 0.7135416269302368
+      },
+      "target_mean_image_auroc": 0.6637893676757812,
+      "target_worst_image_auroc": 0.4466204047203064,
+      "robustad_ard": -0.33621063232421877,
+      "training_seconds": 8335.192,
+      "peak_memory_mib": 986.87
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-pcb-seed42-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed42-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "seed": 42,
+      "source_image_auroc": 1.0,
+      "target_by_shift": {
+        "1": 0.4156018793582916,
+        "2": 0.5906944274902344,
+        "3": 0.6699999570846558,
+        "4": 0.6291666626930237,
+        "5": 0.5601041316986084
+      },
+      "target_mean_image_auroc": 0.5731134116649628,
+      "target_worst_image_auroc": 0.4156018793582916,
+      "robustad_ard": -0.42688658833503723,
+      "training_seconds": 5165.192,
+      "peak_memory_mib": 987.24
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-piled_bags-seed123-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed123-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "seed": 123,
+      "source_image_auroc": 0.9994444847106934,
+      "target_by_shift": {
+        "1": 0.4656481146812439,
+        "2": 0.480590283870697,
+        "3": 0.4494907259941101,
+        "4": 0.6167593002319336,
+        "5": 0.6464351415634155
+      },
+      "target_mean_image_auroc": 0.53178471326828,
+      "target_worst_image_auroc": 0.4494907259941101,
+      "robustad_ard": -0.46765977144241333,
+      "training_seconds": 10238.745,
+      "peak_memory_mib": 383.62
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-piled_bags-seed2026-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed2026-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "seed": 2026,
+      "source_image_auroc": 0.9998888969421387,
+      "target_by_shift": {
+        "1": 0.44388890266418457,
+        "2": 0.4865972101688385,
+        "3": 0.46384260058403015,
+        "4": 0.5447222590446472,
+        "5": 0.6030092239379883
+      },
+      "target_mean_image_auroc": 0.5084120392799377,
+      "target_worst_image_auroc": 0.44388890266418457,
+      "robustad_ard": -0.49147685766220095,
+      "training_seconds": 10393.059,
+      "peak_memory_mib": 383.59
+    },
+    {
+      "path": "<project>\\results\\final-collection\\efficientad-s-baseline-piled_bags-seed42-v20-qtrain\\result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed42-v20-qtrain",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "seed": 42,
+      "source_image_auroc": 0.999666690826416,
+      "target_by_shift": {
+        "1": 0.5062036514282227,
+        "2": 0.48689815402030945,
+        "3": 0.4652314782142639,
+        "4": 0.612407386302948,
+        "5": 0.6267592906951904
+      },
+      "target_mean_image_auroc": 0.5394999921321869,
+      "target_worst_image_auroc": 0.4652314782142639,
+      "robustad_ard": -0.4601666986942291,
+      "training_seconds": 9918.314,
+      "peak_memory_mib": 383.62
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-metal_parts-seed123-v20\\result.json",
+      "run_id": "patchcore-metal_parts-seed123-v20",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "seed": 123,
+      "source_image_auroc": 0.8777777552604675,
+      "target_by_shift": {
+        "1": 0.9325000047683716,
+        "2": 0.893958330154419,
+        "3": 0.9111979007720947,
+        "4": 0.7228124737739563,
+        "5": 0.44999998807907104,
+        "6": 0.5487500429153442
+      },
+      "target_mean_image_auroc": 0.7432031234105428,
+      "target_worst_image_auroc": 0.44999998807907104,
+      "robustad_ard": -0.15196179350217184,
+      "training_seconds": 16.094,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-metal_parts-seed2026-v20\\result.json",
+      "run_id": "patchcore-metal_parts-seed2026-v20",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "seed": 2026,
+      "source_image_auroc": 0.8839869499206543,
+      "target_by_shift": {
+        "1": 0.9348958730697632,
+        "2": 0.9006250500679016,
+        "3": 0.9120833277702332,
+        "4": 0.73479163646698,
+        "5": 0.40958333015441895,
+        "6": 0.49416667222976685
+      },
+      "target_mean_image_auroc": 0.731024314959844,
+      "target_worst_image_auroc": 0.40958333015441895,
+      "robustad_ard": -0.1689032018184662,
+      "training_seconds": 16.395,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-metal_parts-seed42-v20\\result.json",
+      "run_id": "patchcore-metal_parts-seed42-v20",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "seed": 42,
+      "source_image_auroc": 0.8746731281280518,
+      "target_by_shift": {
+        "1": 0.942187488079071,
+        "2": 0.8929166793823242,
+        "3": 0.9035416841506958,
+        "4": 0.729687511920929,
+        "5": 0.3891666829586029,
+        "6": 0.5316666960716248
+      },
+      "target_mean_image_auroc": 0.731527790427208,
+      "target_worst_image_auroc": 0.3891666829586029,
+      "robustad_ard": -0.16224974890549979,
+      "training_seconds": 13.098,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-pcb-seed123-v20\\result.json",
+      "run_id": "patchcore-pcb-seed123-v20",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "seed": 123,
+      "source_image_auroc": 0.992555558681488,
+      "target_by_shift": {
+        "1": 0.5246295928955078,
+        "2": 0.652916669845581,
+        "3": 0.43770831823349,
+        "4": 0.5691666603088379,
+        "5": 0.4777083396911621
+      },
+      "target_mean_image_auroc": 0.5324259161949157,
+      "target_worst_image_auroc": 0.43770831823349,
+      "robustad_ard": -0.4601296424865723,
+      "training_seconds": 19.484,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-pcb-seed2026-v20\\result.json",
+      "run_id": "patchcore-pcb-seed2026-v20",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "seed": 2026,
+      "source_image_auroc": 0.9918889403343201,
+      "target_by_shift": {
+        "1": 0.5900925993919373,
+        "2": 0.6745833158493042,
+        "3": 0.4281249940395355,
+        "4": 0.6272916793823242,
+        "5": 0.4739583432674408
+      },
+      "target_mean_image_auroc": 0.5588101863861084,
+      "target_worst_image_auroc": 0.4281249940395355,
+      "robustad_ard": -0.43307875394821166,
+      "training_seconds": 19.49,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-pcb-seed42-v20\\result.json",
+      "run_id": "patchcore-pcb-seed42-v20",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "seed": 42,
+      "source_image_auroc": 0.992111086845398,
+      "target_by_shift": {
+        "1": 0.5978703498840332,
+        "2": 0.6823611259460449,
+        "3": 0.4087499976158142,
+        "4": 0.652916669845581,
+        "5": 0.4697916805744171
+      },
+      "target_mean_image_auroc": 0.5623379647731781,
+      "target_worst_image_auroc": 0.4087499976158142,
+      "robustad_ard": -0.42977312207221985,
+      "training_seconds": 19.601,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-piled_bags-seed123-v20\\result.json",
+      "run_id": "patchcore-piled_bags-seed123-v20",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "seed": 123,
+      "source_image_auroc": 0.9848888516426086,
+      "target_by_shift": {
+        "1": 0.9349074363708496,
+        "2": 0.565740704536438,
+        "3": 0.7520370483398438,
+        "4": 0.8265740871429443,
+        "5": 0.7041666507720947
+      },
+      "target_mean_image_auroc": 0.7566851854324341,
+      "target_worst_image_auroc": 0.565740704536438,
+      "robustad_ard": -0.22820366621017457,
+      "training_seconds": 21.365,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-piled_bags-seed2026-v20\\result.json",
+      "run_id": "patchcore-piled_bags-seed2026-v20",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "seed": 2026,
+      "source_image_auroc": 0.9864444732666016,
+      "target_by_shift": {
+        "1": 0.937407374382019,
+        "2": 0.5630208253860474,
+        "3": 0.7725925445556641,
+        "4": 0.8274999856948853,
+        "5": 0.7193518877029419
+      },
+      "target_mean_image_auroc": 0.7639745235443115,
+      "target_worst_image_auroc": 0.5630208253860474,
+      "robustad_ard": -0.22246994972229003,
+      "training_seconds": 21.597,
+      "peak_memory_mib": 1825.03
+    },
+    {
+      "path": "<project>\\results\\final-collection\\patchcore-piled_bags-seed42-v20\\result.json",
+      "run_id": "patchcore-piled_bags-seed42-v20",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "seed": 42,
+      "source_image_auroc": 0.9824444651603699,
+      "target_by_shift": {
+        "1": 0.922870397567749,
+        "2": 0.5604398250579834,
+        "3": 0.758888840675354,
+        "4": 0.8305555582046509,
+        "5": 0.7012962698936462
+      },
+      "target_mean_image_auroc": 0.7548101782798767,
+      "target_worst_image_auroc": 0.5604398250579834,
+      "robustad_ard": -0.22763428688049317,
+      "training_seconds": 22.389,
+      "peak_memory_mib": 1825.03
+    }
+  ],
+  "detector_groups": [
+    {
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.8101307153701782,
+        "sample_std": 0.013238326609251384,
+        "bootstrap_ci95": [
+          0.7967320084571838,
+          0.8232026100158691
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.573590851492352,
+        "sample_std": 0.015002984687173152,
+        "bootstrap_ci95": [
+          0.5615798532962799,
+          0.5904079874356588
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.23653986387782625,
+        "sample_std": 0.010956291440900724,
+        "bootstrap_ci95": [
+          -0.24887767434120178,
+          -0.22794729471206665
+        ]
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.9999259312947592,
+        "sample_std": 0.00012829076072805673,
+        "bootstrap_ci95": [
+          0.9997777938842773,
+          1.0
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.6261813302834828,
+        "sample_std": 0.04727354646380608,
+        "bootstrap_ci95": [
+          0.5731134116649628,
+          0.6637893676757812
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.3737446010112762,
+        "sample_std": 0.0473100405193415,
+        "bootstrap_ci95": [
+          -0.42688658833503723,
+          -0.3362106323242188
+        ]
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.999666690826416,
+        "sample_std": 0.00022220611572265625,
+        "bootstrap_ci95": [
+          0.9994444847106934,
+          0.9998888969421387
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.5265655815601349,
+        "sample_std": 0.01618779493866109,
+        "bootstrap_ci95": [
+          0.5084120392799377,
+          0.5394999921321869
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.47310110926628113,
+        "sample_std": 0.01634893365437048,
+        "bootstrap_ci95": [
+          -0.491476857662201,
+          -0.46016669869422905
+        ]
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.8788126111030579,
+        "sample_std": 0.00474236376265012,
+        "bootstrap_ci95": [
+          0.8746731281280518,
+          0.8839869499206543
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.7352517429325317,
+        "sample_std": 0.006890697389679302,
+        "bootstrap_ci95": [
+          0.731024314959844,
+          0.7432031234105428
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.16103824807537928,
+        "sample_std": 0.00853543376934581,
+        "bootstrap_ci95": [
+          -0.1689032018184662,
+          -0.15196179350217184
+        ]
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "pcb",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.9921851952870687,
+        "sample_std": 0.00033943195347578466,
+        "bootstrap_ci95": [
+          0.9918889403343201,
+          0.992555558681488
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.551191355784734,
+        "sample_std": 0.016346791652688597,
+        "bootstrap_ci95": [
+          0.5324259161949157,
+          0.5623379647731781
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.44099383950233456,
+        "sample_std": 0.01665430927458606,
+        "bootstrap_ci95": [
+          -0.46012964248657234,
+          -0.42977312207221985
+        ]
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "source_image_auroc": {
+        "n": 3,
+        "mean": 0.98459259668986,
+        "sample_std": 0.0020163931809671623,
+        "bootstrap_ci95": [
+          0.9824444651603699,
+          0.9864444732666016
+        ]
+      },
+      "target_mean_image_auroc": {
+        "n": 3,
+        "mean": 0.758489962418874,
+        "sample_std": 0.004841406924596358,
+        "bootstrap_ci95": [
+          0.7548101782798767,
+          0.7639745235443115
+        ]
+      },
+      "robustad_ard": {
+        "n": 3,
+        "mean": -0.2261026342709859,
+        "sample_std": 0.003158852003183675,
+        "bootstrap_ci95": [
+          -0.2282036662101746,
+          -0.22246994972229003
+        ]
+      }
+    }
+  ],
+  "paired_detector_comparisons": [
+    {
+      "comparison": "PatchCore_minus_EfficientAD-S",
+      "category": "metal_parts",
+      "paired_seeds": [
+        42,
+        123,
+        2026
+      ],
+      "target_mean_image_auroc_delta": {
+        "n": 3,
+        "mean": 0.16166089144017962,
+        "sample_std": 0.017962106660193045,
+        "bootstrap_ci95": [
+          0.14111980299154914,
+          0.17441840966542566
+        ]
+      },
+      "robustad_ard_delta": {
+        "n": 3,
+        "mean": 0.07550161580244699,
+        "sample_std": 0.004733385936549482,
+        "bootstrap_ci95": [
+          0.07054487367471057,
+          0.0799744725227356
+        ]
+      }
+    },
+    {
+      "comparison": "PatchCore_minus_EfficientAD-S",
+      "category": "pcb",
+      "paired_seeds": [
+        42,
+        123,
+        2026
+      ],
+      "target_mean_image_auroc_delta": {
+        "n": 3,
+        "mean": -0.07498997449874878,
+        "sample_std": 0.05565173251883191,
+        "bootstrap_ci95": [
+          -0.1092152953147888,
+          -0.010775446891784668
+        ]
+      },
+      "robustad_ard_delta": {
+        "n": 3,
+        "mean": -0.06724923849105835,
+        "sample_std": 0.0557986072501133,
+        "bootstrap_ci95": [
+          -0.10199306011199955,
+          -0.002886533737182617
+        ]
+      }
+    },
+    {
+      "comparison": "PatchCore_minus_EfficientAD-S",
+      "category": "piled_bags",
+      "paired_seeds": [
+        42,
+        123,
+        2026
+      ],
+      "target_mean_image_auroc_delta": {
+        "n": 3,
+        "mean": 0.23192438085873923,
+        "sample_std": 0.021025302516991314,
+        "bootstrap_ci95": [
+          0.21531018614768982,
+          0.2555624842643738
+        ]
+      },
+      "robustad_ard_delta": {
+        "n": 3,
+        "mean": 0.24699847499529518,
+        "sample_std": 0.019371699025810537,
+        "bootstrap_ci95": [
+          0.23253241181373593,
+          0.2690069079399109
+        ]
+      }
+    }
+  ],
+  "calibration_groups": [
+    {
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.055,
+          "seed_level_sample_std": 0.010103629710818449,
+          "hierarchical_bootstrap_ci95": [
+            0.019166666666666665,
+            0.09888888888888889
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.020833333333333332,
+          "seed_level_sample_std": 0.01409568272929475,
+          "hierarchical_bootstrap_ci95": [
+            0.004166666666666667,
+            0.04351851851851852
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.02361111111111111,
+          "seed_level_sample_std": 0.013888888888888888,
+          "hierarchical_bootstrap_ci95": [
+            0.006481481481481481,
+            0.04907407407407407
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.002777777777777777,
+          "seed_level_sample_std": 0.00240562612162344,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0064814814814814796
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.007638888888888889,
+          "seed_level_sample_std": 0.006014065304058602,
+          "hierarchical_bootstrap_ci95": [
+            0.001388888888888889,
+            0.018055555555555557
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.0062499999999999995,
+          "seed_level_sample_std": 0.003608439182435161,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.015972222222222224
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": -0.001388888888888889,
+          "seed_level_sample_std": 0.0024056261216234406,
+          "hierarchical_bootstrap_ci95": [
+            -0.005555555555555556,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.6233135427534499,
+          "seed_level_sample_std": 0.01830991870568248,
+          "hierarchical_bootstrap_ci95": [
+            0.4397077697144142,
+            0.8063499551249399
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.4975,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.31333333333333335,
+            0.6749999999999999
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.8912145543981482,
+          "seed_level_sample_std": 0.032653701673483596,
+          "hierarchical_bootstrap_ci95": [
+            0.8008536331741899,
+            0.9638809769241898
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.09149848090277778,
+          "seed_level_sample_std": 0.024393492371137613,
+          "hierarchical_bootstrap_ci95": [
+            0.06225513599537037,
+            0.1313196705005787
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.028838433159722218,
+          "seed_level_sample_std": 0.02143660400894101,
+          "hierarchical_bootstrap_ci95": [
+            0.003472222222222223,
+            0.06691351996527778
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.8892578125,
+          "seed_level_sample_std": 0.024026267170200996,
+          "hierarchical_bootstrap_ci95": [
+            0.8376610649956596,
+            0.9262892659505206
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.3166666666666667,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.10555555555555557,
+            0.5277777777777778
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.30851417824074073,
+          "seed_level_sample_std": 0.020815485856484617,
+          "hierarchical_bootstrap_ci95": [
+            0.1087962962962963,
+            0.5244774034288194
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.020339626736111113,
+          "seed_level_sample_std": 0.00047424486602647955,
+          "hierarchical_bootstrap_ci95": [
+            0.006986038773148148,
+            0.03452351888020833
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.002715386284722222,
+          "seed_level_sample_std": 0.004703187007314579,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.010861545138888888
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.2718831380208333,
+          "seed_level_sample_std": 0.0008750926982883414,
+          "hierarchical_bootstrap_ci95": [
+            0.0909152560763889,
+            0.4545762803819444
+          ]
+        }
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.05448893229166667,
+          "seed_level_sample_std": 0.00034128495890836,
+          "hierarchical_bootstrap_ci95": [
+            0.05356011284722222,
+            0.05531684027777778
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9457060185185184,
+          "seed_level_sample_std": 0.0001419963073763414,
+          "hierarchical_bootstrap_ci95": [
+            0.9449926938657406,
+            0.9464670138888889
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.054772135416666666,
+          "seed_level_sample_std": 0.0005463806824724297,
+          "hierarchical_bootstrap_ci95": [
+            0.05388454861111112,
+            0.05566842990451389
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9454383680555556,
+          "seed_level_sample_std": 0.00033990222508489853,
+          "hierarchical_bootstrap_ci95": [
+            0.9446541883680556,
+            0.9461226851851853
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.036944444444444446,
+          "seed_level_sample_std": 0.006938886664887111,
+          "hierarchical_bootstrap_ci95": [
+            0.01361111111111111,
+            0.06527777777777778
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.000925925925925926,
+          "seed_level_sample_std": 0.0016037507477489605,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0032407407407407406
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.005092592592592593,
+          "seed_level_sample_std": 0.0021215628217388146,
+          "hierarchical_bootstrap_ci95": [
+            0.000925925925925926,
+            0.01111111111111111
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.004166666666666667,
+          "seed_level_sample_std": 0.00367465459870082,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.010648148148148148
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.0125,
+          "seed_level_sample_std": 0.0020833333333333337,
+          "hierarchical_bootstrap_ci95": [
+            0.004861111111111111,
+            0.020833333333333332
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.009027777777777777,
+          "seed_level_sample_std": 0.005242940580049132,
+          "hierarchical_bootstrap_ci95": [
+            0.002777777777777778,
+            0.017361111111111112
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": -0.003472222222222222,
+          "seed_level_sample_std": 0.003182344232608222,
+          "hierarchical_bootstrap_ci95": [
+            -0.00835069444444443,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.5533983652644067,
+          "seed_level_sample_std": 0.04586759113827388,
+          "hierarchical_bootstrap_ci95": [
+            0.3638419877651823,
+            0.7492718188339185
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.49083333333333334,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.31749999999999995,
+            0.6675
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.47973994502314815,
+          "seed_level_sample_std": 0.012946102111383808,
+          "hierarchical_bootstrap_ci95": [
+            0.30555347583912035,
+            0.6631995985243054
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.04927842881944444,
+          "seed_level_sample_std": 0.007969491592137161,
+          "hierarchical_bootstrap_ci95": [
+            0.034339870876736116,
+            0.06478470413773148
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.15742187500000002,
+          "seed_level_sample_std": 0.012015169745481025,
+          "hierarchical_bootstrap_ci95": [
+            0.09959282769097222,
+            0.21396620008680553
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.9139051649305555,
+          "seed_level_sample_std": 0.013158060683027538,
+          "hierarchical_bootstrap_ci95": [
+            0.8830128309461804,
+            0.9374159071180554
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.18972222222222226,
+          "seed_level_sample_std": 0.09478166919196354,
+          "hierarchical_bootstrap_ci95": [
+            0.04500000000000002,
+            0.3988888888888889
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.031043836805555555,
+          "seed_level_sample_std": 0.013294216411480712,
+          "hierarchical_bootstrap_ci95": [
+            0.0077094184027777755,
+            0.06426142939814813
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.0057201244212962965,
+          "seed_level_sample_std": 0.0025641027452372803,
+          "hierarchical_bootstrap_ci95": [
+            0.0013255931712962963,
+            0.011572265625
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.03662109375,
+          "seed_level_sample_std": 0.024283308716785287,
+          "hierarchical_bootstrap_ci95": [
+            0.006944444444444444,
+            0.08088107638888888
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 18,
+          "mean": 0.1673882378472222,
+          "seed_level_sample_std": 0.08800741892264756,
+          "hierarchical_bootstrap_ci95": [
+            0.038834635416666666,
+            0.3469063313802074
+          ]
+        }
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "pcb",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9960362413194445,
+          "seed_level_sample_std": 0.006480290268116617,
+          "hierarchical_bootstrap_ci95": [
+            0.9871853298611112,
+            1.0
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.05441840277777778,
+          "seed_level_sample_std": 0.0003348331617556673,
+          "hierarchical_bootstrap_ci95": [
+            0.053498236762152776,
+            0.055268012152777775
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.002243923611111111,
+          "seed_level_sample_std": 0.003456150412866887,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.007609049479166659
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9457349537037036,
+          "seed_level_sample_std": 0.00011287504108673503,
+          "hierarchical_bootstrap_ci95": [
+            0.9450260416666666,
+            0.9464974320023148
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "target_pool_mode": "mixed",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "automatic_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "far_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "miss_delta": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "calibration_ess_ratio": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "unsupported_rate": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 1.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "randomized_metrics": {
+        "randomized_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9986414930555556,
+          "seed_level_sample_std": 0.002353003050212903,
+          "hierarchical_bootstrap_ci95": [
+            0.9949782986111111,
+            1.0
+          ]
+        },
+        "randomized_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.05472222222222222,
+          "seed_level_sample_std": 0.0005819483467321242,
+          "hierarchical_bootstrap_ci95": [
+            0.05379774305555556,
+            0.05565212673611111
+          ]
+        },
+        "randomized_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.9454383680555556,
+          "seed_level_sample_std": 0.00033990222508489853,
+          "hierarchical_bootstrap_ci95": [
+            0.9446874276620371,
+            0.946112594039352
+          ]
+        },
+        "randomized_gate_coverage": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "randomized_gated_metrics": {
+        "randomized_gated_ordinary_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_far": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_ordinary_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "randomized_gated_weighted_miss": {
+          "seed_count": 3,
+          "shift_count": 15,
+          "mean": 0.0,
+          "seed_level_sample_std": 0.0,
+          "hierarchical_bootstrap_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation_note": "Three-seed intervals are descriptive and must not be promoted to strong significance claims."
+}

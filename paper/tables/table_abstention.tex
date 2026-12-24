@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.9pt}
+\caption{Sources of the review burden of the strict deterministic route, in percent of target images pooled over seeds and named shifts. Resolution: the weighted threshold is infinite; the next two columns give the share of these images that a calibration set of 1{,}000 images with the same weight profile would resolve, and the share whose requirement is set by the clipping range (query weight at the upper clip, every calibration weight at the lower clip, $n_{\min}=7{,}600$). ESS: the global ESS ratio is below 0.30; ESS blind: every calibration weight is clipped to one value, so the ratio is 1 by construction and the gate cannot fail. Support: outside the source $k$-nearest-neighbor envelope. The checks overlap. The counterfactual columns give the automatic coverage when one check is removed and the others are kept, and when the calibration set grows to 1{,}000 images with the ESS ratio held fixed; Strict is the observed coverage.}
+\label{tab:abstention}
+\begin{tabular}{@{}ll rrr rr r rrrr r@{}}
+\toprule
+ & & \multicolumn{3}{c}{Finite resolution} & \multicolumn{2}{c}{ESS} & & \multicolumn{4}{c}{Coverage without} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){9-12}
+Category & Detector & Fail & $n\leq$1k & Clip & Fail & Blind & Support & Resol. & ESS & Support & $n$=1k & Strict \\
+\midrule
+Metal parts & EfficientAD-S & 93.3 & 31.5 & 29.5 & 48.0 & 28.0 & 39.7 & 30.4 & 6.2 & 0.2 & 1.3 & 0.2 \\
+ & PatchCore & 95.8 & 35.2 & 33.0 & 52.0 & 32.0 & 38.9 & 24.1 & 4.2 & 0.0 & 0.4 & 0.0 \\
+\addlinespace
+PCB & EfficientAD-S & 100.0 & 0.0 & 99.9 & 0.0 & 100.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+ & PatchCore & 100.0 & 0.0 & 99.9 & 0.0 & 100.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+\addlinespace
+Piled bags & EfficientAD-S & 100.0 & 0.0 & 99.9 & 0.0 & 100.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+ & PatchCore & 100.0 & 0.0 & 100.0 & 0.0 & 100.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+\addlinespace
+RobustAD & both & 98.2 & 10.5 & 78.4 & 16.3 & 77.2 & 80.2 & 8.9 & 1.7 & $<$0.1 & 0.3 & $<$0.1 \\
+\midrule
+AeBAD-S & EfficientAD-S & 88.4 & 31.3 & 68.3 & 39.2 & 60.8 & 57.1 & 9.3 & 11.2 & 0.1 & 0.0 & 0.0 \\
+ & PatchCore & 98.0 & 1.8 & 51.1 & 39.2 & 50.1 & 53.5 & 22.1 & 1.3 & 0.0 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

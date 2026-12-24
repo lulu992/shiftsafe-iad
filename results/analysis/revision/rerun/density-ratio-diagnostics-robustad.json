@@ -1,0 +1,7878 @@
+{
+  "artifact_type": "density_ratio_and_reference_pool_diagnostics",
+  "row_count": 480,
+  "groups": [
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9050666666666667,
+        "sample_std": 0.00616036339516538,
+        "min": 0.8957777777777778,
+        "max": 0.9128333333333333
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.04851657342301988,
+        "sample_std": 0.009078816160064736,
+        "min": 0.03394876642510111,
+        "max": 0.05812718105647665
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.11709734838831592,
+        "sample_std": 0.019369640265973258,
+        "min": 0.08646642868831045,
+        "max": 0.13894053896153885
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 19.406629369207955,
+        "sample_std": 3.6315264640258933,
+        "min": 13.579506570040445,
+        "max": 23.250872422590657
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.19716767329585547,
+        "sample_std": 0.06385408910442168,
+        "min": 0.12042115080889758,
+        "max": 0.2665133723431412
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.37,
+        "sample_std": 0.0,
+        "min": 0.37,
+        "max": 0.37
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9973722222222222,
+        "sample_std": 0.0012520970064576655,
+        "min": 0.9956111111111111,
+        "max": 0.999
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.3515883079237491,
+        "sample_std": 0.1251465519555636,
+        "min": 0.24406144290464474,
+        "max": 0.5077545189623729
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.3515883079237491,
+        "sample_std": 0.1251465519555636,
+        "min": 0.24406144290464474,
+        "max": 0.5077545189623729
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 78.35123533676808,
+        "sample_std": 36.517661369606614,
+        "min": 36.12974546405271,
+        "max": 114.18193284903742
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.3623940814929362,
+        "sample_std": 0.19970666243025967,
+        "min": 0.05444935364064654,
+        "max": 0.5956422552403973
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.055,
+        "sample_std": 0.0,
+        "min": 0.055,
+        "max": 0.055
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9990888888888889,
+        "sample_std": 0.0006788243286269602,
+        "min": 0.9981944444444444,
+        "max": 0.99975
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.7119978386150588,
+        "sample_std": 0.04623413960312703,
+        "min": 0.6408229750661891,
+        "max": 0.7619026443382535
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.7119978386150588,
+        "sample_std": 0.04623413960312703,
+        "min": 0.6408229750661891,
+        "max": 0.7619026443382535
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 24.054746530988925,
+        "sample_std": 5.8184324566572965,
+        "min": 16.85276716149707,
+        "max": 29.51833142233105
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.8132081333176373,
+        "sample_std": 0.3666160835326069,
+        "min": 0.15934757107573125,
+        "max": 1.0000000000000002
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.045,
+        "sample_std": 0.0,
+        "min": 0.045,
+        "max": 0.045
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9735583333333333,
+        "sample_std": 0.004407095674472044,
+        "min": 0.9686388888888888,
+        "max": 0.9784027777777776
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.1343977720590955,
+        "sample_std": 0.06830799213410987,
+        "min": 0.0790565361750672,
+        "max": 0.24766855144064226
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.1343977720590955,
+        "sample_std": 0.06830799213410987,
+        "min": 0.0790565361750672,
+        "max": 0.24766855144064226
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 39.54540188948348,
+        "sample_std": 5.749447211811068,
+        "min": 31.622614470026875,
+        "max": 46.54443713162166
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.10941023588301842,
+        "sample_std": 0.09300197708799691,
+        "min": 0.05536362621167353,
+        "max": 0.2743961378901495
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.515,
+        "sample_std": 0.0,
+        "min": 0.515,
+        "max": 0.515
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 180.0,
+        "sample_std": 0.0,
+        "min": 180.0,
+        "max": 180.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3333333333333333,
+        "sample_std": 0.0,
+        "min": 0.3333333333333333,
+        "max": 0.3333333333333333
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 3,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9897105368206313,
+        "sample_std": 0.014231713432397767,
+        "min": 0.9714374360130968,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9897105368206313,
+        "sample_std": 0.014231713432397767,
+        "min": 0.9714374360130968,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 2.1813858886291193,
+        "sample_std": 1.6647236024516536,
+        "min": 1.0000000000000002,
+        "max": 4.509195796980834
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 1.5700924586837752e-16,
+        "min": 0.9999999999999998,
+        "max": 1.0000000000000002
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 420.0,
+        "sample_std": 0.0,
+        "min": 420.0,
+        "max": 420.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9392166666666667,
+        "sample_std": 0.007024741329098227,
+        "min": 0.9296388888888889,
+        "max": 0.9478888888888889
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.05331758293627922,
+        "sample_std": 0.009073207132613656,
+        "min": 0.04331596407312895,
+        "max": 0.06696662122978429
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.05331758293627922,
+        "sample_std": 0.009073207132613656,
+        "min": 0.04331596407312895,
+        "max": 0.06696662122978429
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 21.32703317451169,
+        "sample_std": 3.629282853045463,
+        "min": 17.32638562925158,
+        "max": 26.786648491913716
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.13710902938948638,
+        "sample_std": 0.0746466998492842,
+        "min": 0.06977745898168392,
+        "max": 0.22818888753537114
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.315,
+        "sample_std": 0.0,
+        "min": 0.315,
+        "max": 0.315
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9993777777777778,
+        "sample_std": 0.0004416579314300898,
+        "min": 0.9987777777777777,
+        "max": 0.9998888888888889
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.4478266400361131,
+        "sample_std": 0.1617560614992399,
+        "min": 0.22796643287694707,
+        "max": 0.6336908235650827
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.4478266400361131,
+        "sample_std": 0.1617560614992399,
+        "min": 0.22796643287694707,
+        "max": 0.6336908235650827
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 52.15553097345463,
+        "sample_std": 24.214815116933355,
+        "min": 30.4127477860022,
+        "max": 91.18657315077881
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.32160373008933973,
+        "sample_std": 0.1582447246199102,
+        "min": 0.18492020228740078,
+        "max": 0.5748179743680921
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.015,
+        "sample_std": 0.0,
+        "min": 0.015,
+        "max": 0.015
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9756267320959379,
+        "sample_std": 0.013599586597824452,
+        "min": 0.9586068713730233,
+        "max": 0.9889674410579228
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9756267320959379,
+        "sample_std": 0.013599586597824452,
+        "min": 0.9586068713730233,
+        "max": 0.9889674410579228
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 4.654369210939044,
+        "sample_std": 1.5175227949276358,
+        "min": 2.9748280506318934,
+        "max": 6.271350082261509
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.9059387289972772,
+        "sample_std": 0.16513642106472895,
+        "min": 0.6186898350132704,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.19,
+        "sample_std": 0.0,
+        "min": 0.19,
+        "max": 0.19
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 200.0,
+        "sample_std": 0.0,
+        "min": 200.0,
+        "max": 200.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9728972222222222,
+        "sample_std": 0.005063196301756722,
+        "min": 0.9674722222222223,
+        "max": 0.9798611111111111
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.0468812715119993,
+        "sample_std": 0.01005874099401742,
+        "min": 0.038695264435780294,
+        "max": 0.06435683727965609
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.0468812715119993,
+        "sample_std": 0.01005874099401742,
+        "min": 0.038695264435780294,
+        "max": 0.06435683727965609
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 18.75250860479972,
+        "sample_std": 4.023496397606968,
+        "min": 15.478105774312116,
+        "max": 25.742734911862435
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.054003544478453264,
+        "sample_std": 0.01660335079432952,
+        "min": 0.033546194761956895,
+        "max": 0.07746915312722165
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.425,
+        "sample_std": 0.0,
+        "min": 0.425,
+        "max": 0.425
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4,
+        "sample_std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 180.0,
+        "sample_std": 0.0,
+        "min": 180.0,
+        "max": 180.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3333333333333333,
+        "sample_std": 0.0,
+        "min": 0.3333333333333333,
+        "max": 0.3333333333333333
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 140.0,
+        "sample_std": 0.0,
+        "min": 140.0,
+        "max": 140.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 420.0,
+        "sample_std": 0.0,
+        "min": 420.0,
+        "max": 420.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "mixed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.42857142857142855,
+        "sample_std": 0.0,
+        "min": 0.42857142857142855,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.232,
+        "sample_std": 0.01923538406167134,
+        "min": 0.2,
+        "max": 0.25
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.7996666666666667,
+        "sample_std": 0.009018157267082211,
+        "min": 0.7895555555555555,
+        "max": 0.8086666666666668
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.040503004024774476,
+        "sample_std": 0.007139538065736324,
+        "min": 0.03158956801543039,
+        "max": 0.05135981923906572
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.20552248013445418,
+        "sample_std": 0.06392201402670199,
+        "min": 0.16129181456632946,
+        "max": 0.3183720289881643
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 16.201201609909788,
+        "sample_std": 2.8558152262945296,
+        "min": 12.635827206172157,
+        "max": 20.543927695626287
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.2353916531902418,
+        "sample_std": 0.03509141904310477,
+        "min": 0.1763831175943941,
+        "max": 0.26749332177922175
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.37,
+        "sample_std": 0.0,
+        "min": 0.37,
+        "max": 0.37
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.358,
+        "sample_std": 0.031144823004794858,
+        "min": 0.33,
+        "max": 0.41
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9922,
+        "sample_std": 0.0022881201513820244,
+        "min": 0.9893888888888889,
+        "max": 0.995
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.18908113939860005,
+        "sample_std": 0.03540347255631865,
+        "min": 0.15278421849014107,
+        "max": 0.24836949374134035
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.18908113939860005,
+        "sample_std": 0.03540347255631865,
+        "min": 0.15278421849014107,
+        "max": 0.24836949374134035
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 75.63245575944002,
+        "sample_std": 14.161389022527457,
+        "min": 61.11368739605643,
+        "max": 99.34779749653613
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.17358889291210036,
+        "sample_std": 0.12958034058945656,
+        "min": 0.04366193049549003,
+        "max": 0.35364771819895224
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.055,
+        "sample_std": 0.0,
+        "min": 0.055,
+        "max": 0.055
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.17400000000000002,
+        "sample_std": 0.0403732584763727,
+        "min": 0.12,
+        "max": 0.23
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9994,
+        "sample_std": 0.0003002056908023955,
+        "min": 0.9991111111111111,
+        "max": 0.9998888888888889
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.6345894213550725,
+        "sample_std": 0.11095654802619609,
+        "min": 0.518113178158322,
+        "max": 0.8139227315974332
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.6345894213550725,
+        "sample_std": 0.11095654802619609,
+        "min": 0.518113178158322,
+        "max": 0.8139227315974332
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 39.720329757526784,
+        "sample_std": 9.131561823271497,
+        "min": 29.296435318397673,
+        "max": 52.88957231692292
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.7659102168356934,
+        "sample_std": 0.36347239935394876,
+        "min": 0.12809235404175473,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.045,
+        "sample_std": 0.0,
+        "min": 0.045,
+        "max": 0.045
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.5,
+        "sample_std": 0.017320508075688787,
+        "min": 0.47,
+        "max": 0.51
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9507666666666666,
+        "sample_std": 0.008259992078434591,
+        "min": 0.9418888888888889,
+        "max": 0.96
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.08596047905234312,
+        "sample_std": 0.024495827017324417,
+        "min": 0.05347224755739412,
+        "max": 0.11434006174789578
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.08596047905234312,
+        "sample_std": 0.024495827017324417,
+        "min": 0.05347224755739412,
+        "max": 0.11434006174789578
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 34.384191620937244,
+        "sample_std": 9.798330806929766,
+        "min": 21.388899022957645,
+        "max": 45.73602469915831
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.049971641528792084,
+        "sample_std": 0.015835135006855648,
+        "min": 0.03377678491563416,
+        "max": 0.07191141072359328
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.515,
+        "sample_std": 0.0,
+        "min": 0.515,
+        "max": 0.515
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 50.0,
+        "sample_std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.6,
+        "sample_std": 0.0,
+        "min": 0.6,
+        "max": 0.6
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 50.0,
+        "sample_std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3,
+        "sample_std": 0.014142135623730944,
+        "min": 0.28,
+        "max": 0.32
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.5047619047619047,
+        "sample_std": 0.015058465048420852,
+        "min": 0.4857142857142857,
+        "max": 0.5238095238095238
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 90.0,
+        "sample_std": 0.0,
+        "min": 90.0,
+        "max": 90.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.24666666666666665,
+        "sample_std": 0.009296222517045274,
+        "min": 0.23333333333333334,
+        "max": 0.25555555555555554
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.20857142857142857,
+        "sample_std": 0.06436503043467891,
+        "min": 0.12857142857142856,
+        "max": 0.3
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 4,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.2257142857142857,
+        "sample_std": 0.09113793090135189,
+        "min": 0.08571428571428572,
+        "max": 0.32857142857142857
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9999218598969686,
+        "sample_std": 0.00017472658214769067,
+        "min": 0.9996092994848418,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9999218598969686,
+        "sample_std": 0.00017472658214769067,
+        "min": 0.9996092994848418,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0139870784426739,
+        "sample_std": 0.0312760582044403,
+        "min": 1.0000000000000002,
+        "max": 1.0699353922133688
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 3.9720546451956367e-16,
+        "min": 1.0,
+        "max": 1.0000000000000009
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 1,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.26285714285714284,
+        "sample_std": 0.012777531299998791,
+        "min": 0.24285714285714285,
+        "max": 0.2714285714285714
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9803146620234798,
+        "sample_std": 0.027335983036240425,
+        "min": 0.9382900736385719,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9803146620234798,
+        "sample_std": 0.027335983036240425,
+        "min": 0.9382900736385719,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 3.2804795259379818,
+        "sample_std": 3.2054511095147964,
+        "min": 1.0000000000000002,
+        "max": 8.470713307844534
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 1.5700924586837752e-16,
+        "min": 0.9999999999999998,
+        "max": 1.0000000000000002
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.46285714285714286,
+        "sample_std": 0.008518354199999197,
+        "min": 0.45714285714285713,
+        "max": 0.47619047619047616
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4228571428571428,
+        "sample_std": 0.010323563518418464,
+        "min": 0.40476190476190477,
+        "max": 0.42857142857142855
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9990476190476191,
+        "sample_std": 0.002129588549999792,
+        "min": 0.9952380952380953,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4514285714285714,
+        "sample_std": 0.047903909866511586,
+        "min": 0.3904761904761905,
+        "max": 0.5047619047619047
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.38666666666666666,
+        "sample_std": 0.01593638145779193,
+        "min": 0.3619047619047619,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3466666666666667,
+        "sample_std": 0.028252184712745366,
+        "min": 0.3047619047619048,
+        "max": 0.38095238095238093
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.072,
+        "sample_std": 0.013038404810405297,
+        "min": 0.06,
+        "max": 0.09
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.8875611111111111,
+        "sample_std": 0.010400068257135965,
+        "min": 0.8741944444444444,
+        "max": 0.902
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.040568952579240695,
+        "sample_std": 0.008565299275974532,
+        "min": 0.034780849896913255,
+        "max": 0.055712323475628905
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.04236701661357572,
+        "sample_std": 0.011060338386505254,
+        "min": 0.03603218216908072,
+        "max": 0.061985462714735214
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 16.227581031696275,
+        "sample_std": 3.426119710389814,
+        "min": 13.912339958765301,
+        "max": 22.284929390251563
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.08826776161022587,
+        "sample_std": 0.02249685211879757,
+        "min": 0.07147727891700205,
+        "max": 0.1267078649948685
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.315,
+        "sample_std": 0.0,
+        "min": 0.315,
+        "max": 0.315
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.12200000000000001,
+        "sample_std": 0.01643167672515499,
+        "min": 0.11,
+        "max": 0.14
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9996666666666667,
+        "sample_std": 0.00031426968052733294,
+        "min": 0.9993333333333334,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.6608496780974829,
+        "sample_std": 0.2486612463560142,
+        "min": 0.26819578145788536,
+        "max": 0.8618881286736376
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.6608496780974829,
+        "sample_std": 0.2486612463560142,
+        "min": 0.26819578145788536,
+        "max": 0.8618881286736376
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 37.00646367940319,
+        "sample_std": 41.649150055723226,
+        "min": 6.6170114133753035,
+        "max": 107.27831258315413
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.5098416460619991,
+        "sample_std": 0.31565050206405154,
+        "min": 0.20419927303956806,
+        "max": 0.9499954562542656
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.015,
+        "sample_std": 0.0,
+        "min": 0.015,
+        "max": 0.015
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.10400000000000001,
+        "sample_std": 0.005477225575051659,
+        "min": 0.1,
+        "max": 0.11
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9220086910097968,
+        "sample_std": 0.06977126729278182,
+        "min": 0.8059003025171629,
+        "max": 0.9737046586609981
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9220086910097968,
+        "sample_std": 0.06977126729278182,
+        "min": 0.8059003025171629,
+        "max": 0.9737046586609981
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 11.738639687523051,
+        "sample_std": 12.446200737005128,
+        "min": 4.116229215172243,
+        "max": 33.51480010650951
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.8174102730089351,
+        "sample_std": 0.4053287531213347,
+        "min": 0.09234071200716593,
+        "max": 1.0000000000000002
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.19,
+        "sample_std": 0.0,
+        "min": 0.19,
+        "max": 0.19
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.268,
+        "sample_std": 0.004472135954999583,
+        "min": 0.26,
+        "max": 0.27
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9706277777777778,
+        "sample_std": 0.004590381785676613,
+        "min": 0.9636666666666667,
+        "max": 0.9759722222222222
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.06427763530880551,
+        "sample_std": 0.008022979319885798,
+        "min": 0.05373337536207768,
+        "max": 0.07520607163691295
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.06427763530880551,
+        "sample_std": 0.008022979319885798,
+        "min": 0.05373337536207768,
+        "max": 0.07520607163691295
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 25.711054123522203,
+        "sample_std": 3.20919172795432,
+        "min": 21.49335014483107,
+        "max": 30.08242865476518
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.06564993051392888,
+        "sample_std": 0.021921616391929577,
+        "min": 0.03921938963733721,
+        "max": 0.09906595353004329
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.425,
+        "sample_std": 0.0,
+        "min": 0.425,
+        "max": 0.425
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 50.0,
+        "sample_std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.472,
+        "sample_std": 0.033466401061363026,
+        "min": 0.44,
+        "max": 0.52
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 50.0,
+        "sample_std": 0.0,
+        "min": 50.0,
+        "max": 50.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.38,
+        "sample_std": 0.020000000000000018,
+        "min": 0.36,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.38666666666666666,
+        "sample_std": 0.01444357227438391,
+        "min": 0.37142857142857144,
+        "max": 0.4
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 90.0,
+        "sample_std": 0.0,
+        "min": 90.0,
+        "max": 90.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.2288888888888889,
+        "sample_std": 0.009938079899999067,
+        "min": 0.2111111111111111,
+        "max": 0.23333333333333334
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.4942857142857143,
+        "sample_std": 0.0162882203585591,
+        "min": 0.4714285714285714,
+        "max": 0.5142857142857142
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3657142857142857,
+        "sample_std": 0.03859787453173229,
+        "min": 0.32857142857142857,
+        "max": 0.4142857142857143
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 70.0,
+        "sample_std": 0.0,
+        "min": 70.0,
+        "max": 70.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.47714285714285715,
+        "sample_std": 0.012777531299998802,
+        "min": 0.45714285714285713,
+        "max": 0.4857142857142857
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.10476190476190476,
+        "sample_std": 0.009523809523809525,
+        "min": 0.09523809523809523,
+        "max": 0.11428571428571428
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 210.0,
+        "sample_std": 0.0,
+        "min": 210.0,
+        "max": 210.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.3657142857142857,
+        "sample_std": 0.003984095364447985,
+        "min": 0.3619047619047619,
+        "max": 0.37142857142857144
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.2552380952380952,
+        "sample_std": 0.01831941339206794,
+        "min": 0.23809523809523808,
+        "max": 0.2857142857142857
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.21333333333333332,
+        "sample_std": 0.014443572274383908,
+        "min": 0.19047619047619047,
+        "max": 0.22857142857142856
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "score_trimmed",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 105.0,
+        "sample_std": 0.0,
+        "min": 105.0,
+        "max": 105.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.29523809523809524,
+        "sample_std": 0.009523809523809545,
+        "min": 0.2857142857142857,
+        "max": 0.3047619047619048
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.8601851851851852,
+        "sample_std": 0.011078994865468662,
+        "min": 0.8511111111111112,
+        "max": 0.8794444444444445
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.040301433654801426,
+        "sample_std": 0.005384600170010319,
+        "min": 0.034169353922858976,
+        "max": 0.04890668976491444
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.13425619088169163,
+        "sample_std": 0.01906616692990813,
+        "min": 0.12207580942555693,
+        "max": 0.16805053001592507
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 16.12057346192057,
+        "sample_std": 2.1538400680041283,
+        "min": 13.667741569143589,
+        "max": 19.562675905965776
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.21854263059660625,
+        "sample_std": 0.1352732300334844,
+        "min": 0.12009099948688376,
+        "max": 0.4471216015813712
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.37,
+        "sample_std": 0.0,
+        "min": 0.37,
+        "max": 0.37
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9972129629629629,
+        "sample_std": 0.0010197803631302861,
+        "min": 0.9956481481481481,
+        "max": 0.9983333333333333
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.3296074400077896,
+        "sample_std": 0.12462763209179085,
+        "min": 0.23931454025400564,
+        "max": 0.5426437031522007
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.3296074400077896,
+        "sample_std": 0.12462763209179085,
+        "min": 0.23931454025400564,
+        "max": 0.5426437031522007
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 79.35101668770812,
+        "sample_std": 34.07291053965628,
+        "min": 19.547161469661408,
+        "max": 103.39062066400732
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.2795819445361436,
+        "sample_std": 0.2607171810353353,
+        "min": 0.03534562377731673,
+        "max": 0.7017101004360479
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.055,
+        "sample_std": 0.0,
+        "min": 0.055,
+        "max": 0.055
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9994537037037037,
+        "sample_std": 0.00030604618298222104,
+        "min": 0.9989351851851851,
+        "max": 0.9997222222222222
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.6923204970995676,
+        "sample_std": 0.0658403717748004,
+        "min": 0.5868282982062643,
+        "max": 0.7455643223275397
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.6923204970995676,
+        "sample_std": 0.0658403717748004,
+        "min": 0.5868282982062643,
+        "max": 0.7455643223275397
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 24.67934781766188,
+        "sample_std": 6.209474863991455,
+        "min": 17.068828985517968,
+        "max": 30.860989561421338
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.8042383409307821,
+        "sample_std": 0.3885840404148771,
+        "min": 0.11000412775320549,
+        "max": 0.9999999999999998
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.045,
+        "sample_std": 0.0,
+        "min": 0.045,
+        "max": 0.045
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9677685185185185,
+        "sample_std": 0.005741618063189052,
+        "min": 0.9593055555555556,
+        "max": 0.975462962962963
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.13512926345314485,
+        "sample_std": 0.05015410984354847,
+        "min": 0.0799922671381324,
+        "max": 0.1906919412332033
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.13512926345314485,
+        "sample_std": 0.05015410984354847,
+        "min": 0.0799922671381324,
+        "max": 0.1906919412332033
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 53.94843802627159,
+        "sample_std": 20.097335981877716,
+        "min": 31.99690685525296,
+        "max": 76.2767764932813
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.16307080799595589,
+        "sample_std": 0.20157826623861033,
+        "min": 0.03487523484583411,
+        "max": 0.5099911839651291
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.515,
+        "sample_std": 0.0,
+        "min": 0.515,
+        "max": 0.515
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 60.0,
+        "sample_std": 0.0,
+        "min": 60.0,
+        "max": 60.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 60.0,
+        "sample_std": 0.0,
+        "min": 60.0,
+        "max": 60.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 4,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.999802776274154,
+        "sample_std": 0.0004410056577679514,
+        "min": 0.9990138813707691,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.999802776274154,
+        "sample_std": 0.0004410056577679514,
+        "min": 0.9990138813707691,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.035303046926478,
+        "sample_std": 0.0789400127404692,
+        "min": 1.0000000000000002,
+        "max": 1.1765152346323888
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 1.9860273225978183e-16,
+        "min": 1.0,
+        "max": 1.0000000000000004
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 4,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9996827274447191,
+        "sample_std": 0.0007094430010036755,
+        "min": 0.9984136372235946,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9996827274447191,
+        "sample_std": 0.0007094430010036755,
+        "min": 0.9984136372235946,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0567917873953163,
+        "sample_std": 0.12699029717964272,
+        "min": 1.0000000000000002,
+        "max": 1.2839589369765811
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.9999999999999999,
+        "sample_std": 1.9860273225978183e-16,
+        "min": 0.9999999999999996,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9694004665760032,
+        "sample_std": 0.035053595483448184,
+        "min": 0.919563873430646,
+        "max": 0.9953404279703405
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9694004665760032,
+        "sample_std": 0.035053595483448184,
+        "min": 0.919563873430646,
+        "max": 0.9953404279703405
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 5.534914657484569,
+        "sample_std": 4.981603508930795,
+        "min": 1.8340633933091126,
+        "max": 12.769463262879805
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.996404075088927,
+        "sample_std": 0.008040732543143855,
+        "min": 0.9820203754446355,
+        "max": 1.0000000000000002
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 240.0,
+        "sample_std": 0.0,
+        "min": 240.0,
+        "max": 240.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9991851851851852,
+        "sample_std": 0.001376721394103427,
+        "min": 0.9967592592592593,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9195185185185185,
+        "sample_std": 0.010524625737458817,
+        "min": 0.9021759259259259,
+        "max": 0.9309259259259259
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.03908397316525378,
+        "sample_std": 0.008189840415283811,
+        "min": 0.025506458951174506,
+        "max": 0.047239747587079335
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.03950551339660578,
+        "sample_std": 0.00825764597149012,
+        "min": 0.025506458951174506,
+        "max": 0.047239747587079335
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 15.633589266101511,
+        "sample_std": 3.2759361661135236,
+        "min": 10.202583580469803,
+        "max": 18.895899034831732
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.1179860626747707,
+        "sample_std": 0.024492543393080293,
+        "min": 0.08651016831452855,
+        "max": 0.1519328064273619
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.315,
+        "sample_std": 0.0,
+        "min": 0.315,
+        "max": 0.315
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9992407407407408,
+        "sample_std": 0.0005284677101898293,
+        "min": 0.9983796296296297,
+        "max": 0.9998148148148148
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.5650060491738644,
+        "sample_std": 0.1717368782126638,
+        "min": 0.30346537074253843,
+        "max": 0.7748026273281047
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.5650060491738644,
+        "sample_std": 0.1717368782126638,
+        "min": 0.30346537074253843,
+        "max": 0.7748026273281047
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 32.544311433262905,
+        "sample_std": 15.873027303343791,
+        "min": 15.055961497848859,
+        "max": 50.31877295441442
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.20351414375062712,
+        "sample_std": 0.14521365580035053,
+        "min": 0.048888497330981426,
+        "max": 0.4135511020077462
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.015,
+        "sample_std": 0.0,
+        "min": 0.015,
+        "max": 0.015
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.9544308522230815,
+        "sample_std": 0.0308675240202956,
+        "min": 0.9038025332859503,
+        "max": 0.9816473795823378
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.9544308522230815,
+        "sample_std": 0.0308675240202956,
+        "min": 0.9038025332859503,
+        "max": 0.9816473795823378
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 8.049245741473907,
+        "sample_std": 4.921733994030133,
+        "min": 3.19655691161457,
+        "max": 16.04424766033028
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.8841107893211686,
+        "sample_std": 0.24918924749460375,
+        "min": 0.43856590835571674,
+        "max": 1.0000000000000004
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.19,
+        "sample_std": 0.0,
+        "min": 0.19,
+        "max": 0.19
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        200
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        80
+      ],
+      "degenerate_equal_weight_seeds": 0,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 0.9765416666666666,
+        "sample_std": 0.003355347828988505,
+        "min": 0.9726388888888888,
+        "max": 0.980648148148148
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 0.13156069464917905,
+        "sample_std": 0.04032788100504518,
+        "min": 0.08311744554940484,
+        "max": 0.18482987012075952
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 0.13156069464917905,
+        "sample_std": 0.04032788100504518,
+        "min": 0.08311744554940484,
+        "max": 0.18482987012075952
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 52.624277859671615,
+        "sample_std": 16.131152402018074,
+        "min": 33.246978219761935,
+        "max": 73.93194804830381
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 0.06500568241005418,
+        "sample_std": 0.027645261403374144,
+        "min": 0.041709194029822864,
+        "max": 0.11001810977569641
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 0.425,
+        "sample_std": 0.0,
+        "min": 0.425,
+        "max": 0.425
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 60.0,
+        "sample_std": 0.0,
+        "min": 60.0,
+        "max": 60.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "shift": 6,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        100
+      ],
+      "target_normal_images": [
+        60
+      ],
+      "target_anomalous_images": [
+        40
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 60.0,
+        "sample_std": 0.0,
+        "min": 60.0,
+        "max": 60.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        180
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "pcb",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        140
+      ],
+      "target_normal_images": [
+        80
+      ],
+      "target_anomalous_images": [
+        60
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "min": 80.0,
+        "max": 80.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 1,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 2,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        420
+      ],
+      "target_normal_images": [
+        240
+      ],
+      "target_anomalous_images": [
+        180
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 240.0,
+        "sample_std": 0.0,
+        "min": 240.0,
+        "max": 240.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 3,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 4,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "regime": "oracle_normal",
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "shift": 5,
+      "seeds": [
+        7,
+        42,
+        99,
+        123,
+        2026
+      ],
+      "source_calibration_size": [
+        36
+      ],
+      "target_images": [
+        210
+      ],
+      "target_normal_images": [
+        120
+      ],
+      "target_anomalous_images": [
+        90
+      ],
+      "degenerate_equal_weight_seeds": 5,
+      "target_reference_count": {
+        "n_seeds": 5,
+        "mean": 120.0,
+        "sample_std": 0.0,
+        "min": 120.0,
+        "max": 120.0
+      },
+      "target_reference_anomaly_fraction": {
+        "n_seeds": 5,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "domain_auc": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "source_weight_min": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_median": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "source_weight_max": {
+        "n_seeds": 5,
+        "mean": 1.0000000000000002,
+        "sample_std": 0.0,
+        "min": 1.0000000000000002,
+        "max": 1.0000000000000002
+      },
+      "calibration_ess_ratio": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "unsupported_rate": {
+        "n_seeds": 5,
+        "mean": 1.0,
+        "sample_std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  ]
+}

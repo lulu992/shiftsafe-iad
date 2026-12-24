@@ -1,0 +1,87 @@
+{
+  "remote_root": "/workspace/datasets",
+  "local_download_allowed": false,
+  "datasets": [
+    {
+      "id": "robustad",
+      "role": "primary_real_shift_benchmark",
+      "source": "https://huggingface.co/datasets/AmazonScience/RobustAD",
+      "provider": "Amazon Science",
+      "provisioning": "git_metadata_plus_verified_per_file_resolve_download",
+      "transport_endpoint": "https://hf-mirror.com",
+      "source_commit": "82c642b2d18be60f2dab104f8dd4dea1f4ccfacb",
+      "verified_manifest_files": 5354,
+      "verified_size_gib": 15.156,
+      "status": "verified_on_all_workers",
+      "replicas": {
+        "A": "verified",
+        "B": "verified",
+        "C": "verified",
+        "D": "verified"
+      }
+    },
+    {
+      "id": "mvtec_ad_2",
+      "role": "primary_lighting_shift_benchmark",
+      "source": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad-2",
+      "provider": "MVTec Software GmbH",
+      "provisioning": "official_archive_url_required",
+      "license": "CC-BY-NC-SA-4.0",
+      "public_test_available": true,
+      "private_test_requires_official_evaluation_server": true,
+      "archive_name": "mvtec_ad_2.tar.gz",
+      "archive_size_bytes": 32739596982,
+      "archive_sha256": "c0ded99ef32bfc8e352d52beb44515e5b292b8598cb963aadfa91ca0763505e4",
+      "remote_worker": "B",
+      "remote_path": "/workspace/datasets/MVTec-AD-2",
+      "download_started_at": "2026-07-20T05:04:24+08:00",
+      "provisioned_at": "2026-07-20T06:01:46+08:00",
+      "extracted_file_count": 8711,
+      "extracted_size_bytes": 32743700457,
+      "external_validation": {
+        "mvtec_ad_2_patchcore_seed42_public_test": "results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-*-seed42-v20.json",
+        "status": "patchcore_pilot_complete"
+      },
+      "status": "verified_extracted"
+    },
+    {
+      "id": "aebad",
+      "role": "aero_engine_blade_domain_shift_benchmark",
+      "source": "https://github.com/zhangzilongc/MMR",
+      "provider": "AeBAD/MMR authors",
+      "provisioning": "authenticated_official_archive_url_required",
+      "official_share": "https://cloud.189.cn/web/share?code=nYraE3uMRJn2",
+      "official_access_code": "g4pr",
+      "archive_name": "AeBAD.zip",
+      "archive_size_bytes": 1616195913,
+      "archive_sha256": "c643b5e956acdf5949cceab0b495b86be846cda198c01c05666207b81b450080",
+      "license": "CC-BY-4.0",
+      "source_metadata_verified_at": "2026-07-19T00:14:27+08:00",
+      "google_drive_connectivity": {
+        "file_id": "14wkZAFFeudlg0NMFLsiGwS0E593b-lNo",
+        "workers_tested": ["A", "B", "C", "D"],
+        "status": "connection_timeout_or_refused",
+        "last_rechecked_at": "2026-07-20T04:46:00+08:00"
+      },
+      "community_mirror_audit": {
+        "huggingface": "AI4Manufacturing/179",
+        "huggingface_status": "manual_access_gate_and_noncanonical_schema",
+        "kaggle": "mdjahidhasansawikot/aebad-s",
+        "kaggle_status": "unknown_license_and_download_endpoint_404",
+        "accepted_for_paper": false
+      },
+      "local_download_allowed": false,
+      "remote_worker": "B",
+      "remote_path": "/workspace/datasets/AeBAD",
+      "provisioned_at": "2026-07-20T05:51:22+08:00",
+      "extracted_file_count": 7344,
+      "extracted_size_bytes": 1696716623,
+      "external_validation": {
+        "aebad_s_patchcore_seed42": "results/external-validation/aebad-s/patchcore-aebad-s-seed42-v20.json",
+        "aebad_s_efficientad_s_seed42_5k": "results/external-validation/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000.json",
+        "status": "pilot_complete"
+      },
+      "status": "verified_extracted"
+    }
+  ]
+}

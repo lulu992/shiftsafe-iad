@@ -1,0 +1,372 @@
+{
+  "artifact_type": "matched_control_paired_uncertainty",
+  "source": "<run-root>/shiftsafe-runs/analysis/rerun-30/matched-review.json",
+  "bootstrap": {
+    "replicates": 10000,
+    "generator_seed": 20260719,
+    "scheme": "resample seeds, then target shifts within each sampled seed",
+    "seeds": 5
+  },
+  "groups": [
+    {
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.25333333333333335,
+      "gate_defect_escape": 0.21710286458333333,
+      "comparator_defect_escape": 0.23625000000000002,
+      "defect_escape": {
+        "point_estimate": -0.01914713541666668,
+        "ci95": [
+          -0.03356136067708336,
+          -0.006370442708333328
+        ],
+        "cells": 30,
+        "cells_gate_lower": 8,
+        "cells_equal": 22,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0007910156250000004,
+        "ci95": [
+          0.00023328993055555524,
+          0.0014388292100694455
+        ],
+        "cells": 30,
+        "cells_gate_lower": 0,
+        "cells_equal": 22,
+        "cells_gate_higher": 8
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "metal_parts",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.25333333333333335,
+      "gate_defect_escape": 0.21710286458333333,
+      "comparator_defect_escape": 0.23614095052083334,
+      "defect_escape": {
+        "point_estimate": -0.0190380859375,
+        "ci95": [
+          -0.03316581217447918,
+          -0.006419677734374994
+        ],
+        "cells": 30,
+        "cells_gate_lower": 8,
+        "cells_equal": 22,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0007118055555555548,
+        "ci95": [
+          0.00022352430555555531,
+          0.0012424045138888882
+        ],
+        "cells": 30,
+        "cells_gate_lower": 0,
+        "cells_equal": 22,
+        "cells_gate_higher": 8
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "pcb",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "EfficientAD-S",
+      "category": "piled_bags",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.20066666666666672,
+      "gate_defect_escape": 0.17770833333333333,
+      "comparator_defect_escape": 0.19056803385416668,
+      "defect_escape": {
+        "point_estimate": -0.012859700520833331,
+        "ci95": [
+          -0.022697591145833324,
+          -0.004503580729166663
+        ],
+        "cells": 30,
+        "cells_gate_lower": 7,
+        "cells_equal": 23,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": -8.680555555555553e-05,
+        "ci95": [
+          -0.00023220486111111193,
+          2.604166666666698e-05
+        ],
+        "cells": 30,
+        "cells_gate_lower": 5,
+        "cells_equal": 23,
+        "cells_gate_higher": 2
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "metal_parts",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.20066666666666672,
+      "gate_defect_escape": 0.17770833333333333,
+      "comparator_defect_escape": 0.18977864583333334,
+      "defect_escape": {
+        "point_estimate": -0.012070312500000003,
+        "ci95": [
+          -0.021518880208333337,
+          -0.004383138020833332
+        ],
+        "cells": 30,
+        "cells_gate_lower": 7,
+        "cells_equal": 23,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0002853732638888886,
+        "ci95": [
+          8.68055555555556e-05,
+          0.0005371093749999987
+        ],
+        "cells": 30,
+        "cells_gate_lower": 0,
+        "cells_equal": 23,
+        "cells_gate_higher": 7
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "pcb",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "pcb",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "comparator": "random_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    },
+    {
+      "detector": "PatchCore",
+      "category": "piled_bags",
+      "comparator": "score_margin_matched",
+      "mean_automatic_coverage": 0.0,
+      "gate_defect_escape": 0.0,
+      "comparator_defect_escape": 0.0,
+      "defect_escape": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      },
+      "population_far": {
+        "point_estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cells": 25,
+        "cells_gate_lower": 0,
+        "cells_equal": 25,
+        "cells_gate_higher": 0
+      }
+    }
+  ]
+}

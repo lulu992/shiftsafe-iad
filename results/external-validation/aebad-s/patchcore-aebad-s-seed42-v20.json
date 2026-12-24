@@ -1,0 +1,96 @@
+{
+  "artifact_type": "external_validation_pilot",
+  "status": "complete",
+  "run_id": "patchcore-aebad-s-seed42-v20",
+  "started_at": "2026-07-19T22:06:04.263833+00:00",
+  "command": "scripts/run_aebad_s_baseline.py --detector patchcore --dataset-root /workspace/datasets/AeBAD --output-root /workspace/shiftsafe-runs/aebad-s --seed 42 --conditions same background illumination view --num-workers 4",
+  "worker_hostname": "remote-worker",
+  "pid": 756588,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "anomalib": "2.4.2",
+  "project_commit": null,
+  "project_tree_sha256": "1579c2aa7e619a5aa2f6ab55bd124612336e9723c8c0b614c080c7a6b689a4b3",
+  "dataset_id": "aebad_s",
+  "dataset_manifest": {
+    "archive_format": "zip",
+    "archive_name": "AeBAD.zip",
+    "archive_retained": false,
+    "archive_sha256": "c643b5e956acdf5949cceab0b495b86be846cda198c01c05666207b81b450080",
+    "archive_size_bytes": 1616195913,
+    "artifact_type": "dataset_provisioning_manifest",
+    "content_root": "/workspace/datasets/AeBAD/content",
+    "dataset_id": "aebad",
+    "extracted_file_count": 7344,
+    "extracted_size_bytes": 1696716623,
+    "official_source_page": "https://github.com/zhangzilongc/MMR",
+    "provisioned_at": "2026-07-19T21:51:22.323494+00:00",
+    "status": "complete"
+  },
+  "dataset_clean_view": "/workspace/datasets/AeBAD/.clean-aebad-s/AeBAD_S",
+  "detector": "patchcore",
+  "conditions": [
+    "same",
+    "background",
+    "illumination",
+    "view"
+  ],
+  "seed": 42,
+  "val_split_mode": "from_train",
+  "val_split_ratio": 0.2,
+  "max_steps": null,
+  "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1",
+  "scores_file_score_space": "raw_pre_postprocessor_pred_score",
+  "results": [
+    {
+      "condition": "same",
+      "test_seconds": 25.104,
+      "num_images": 689,
+      "metrics": [
+        {
+          "image_AUROC": 0.6650373935699463
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/patchcore-aebad-s-seed42-v20/scores/condition-same.jsonl"
+    },
+    {
+      "condition": "background",
+      "test_seconds": 13.695,
+      "num_images": 305,
+      "metrics": [
+        {
+          "image_AUROC": 0.7089166045188904
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/patchcore-aebad-s-seed42-v20/scores/condition-background.jsonl"
+    },
+    {
+      "condition": "illumination",
+      "test_seconds": 12.646,
+      "num_images": 273,
+      "metrics": [
+        {
+          "image_AUROC": 0.6604040861129761
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/patchcore-aebad-s-seed42-v20/scores/condition-illumination.jsonl"
+    },
+    {
+      "condition": "view",
+      "test_seconds": 14.17,
+      "num_images": 372,
+      "metrics": [
+        {
+          "image_AUROC": 0.6243400573730469
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/aebad-s/patchcore-aebad-s-seed42-v20/scores/condition-view.jsonl"
+    }
+  ],
+  "completed_at": "2026-07-19T22:08:49.226649+00:00",
+  "elapsed_seconds": 164.963,
+  "training_seconds": 94.772,
+  "peak_memory_mib": 5101.03,
+  "checkpoint": "/workspace/shiftsafe-runs/aebad-s/patchcore-aebad-s-seed42-v20/checkpoints/final.ckpt"
+}

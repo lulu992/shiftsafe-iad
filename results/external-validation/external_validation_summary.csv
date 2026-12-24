@@ -1,0 +1,17 @@
+dataset,unit,detector,seed,budget,num_images,image_auroc,source_file
+AeBAD-S,same,efficientad_s,42,5000 steps,689,0.4704461693763733,results/external-validation/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000.json
+AeBAD-S,background,efficientad_s,42,5000 steps,305,0.317889004945755,results/external-validation/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000.json
+AeBAD-S,illumination,efficientad_s,42,5000 steps,273,0.3866666853427887,results/external-validation/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000.json
+AeBAD-S,view,efficientad_s,42,5000 steps,372,0.41746893525123596,results/external-validation/aebad-s/efficientad_s-aebad-s-seed42-v20-steps5000.json
+AeBAD-S,same,patchcore,42,1 epoch,689,0.6650373935699463,results/external-validation/aebad-s/patchcore-aebad-s-seed42-v20.json
+AeBAD-S,background,patchcore,42,1 epoch,305,0.7089166045188904,results/external-validation/aebad-s/patchcore-aebad-s-seed42-v20.json
+AeBAD-S,illumination,patchcore,42,1 epoch,273,0.6604040861129761,results/external-validation/aebad-s/patchcore-aebad-s-seed42-v20.json
+AeBAD-S,view,patchcore,42,1 epoch,372,0.6243400573730469,results/external-validation/aebad-s/patchcore-aebad-s-seed42-v20.json
+MVTec AD 2,can,patchcore,42,1 epoch,162,0.4632716476917267,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-can-seed42-v20.json
+MVTec AD 2,fabric,patchcore,42,1 epoch,156,0.6319865584373474,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-fabric-seed42-v20.json
+MVTec AD 2,fruit_jelly,patchcore,42,1 epoch,80,0.8866666555404663,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-fruit_jelly-seed42-v20.json
+MVTec AD 2,rice,patchcore,42,1 epoch,132,0.5206348896026611,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-rice-seed42-v20.json
+MVTec AD 2,sheet_metal,patchcore,42,1 epoch,114,0.762499988079071,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-sheet_metal-seed42-v20.json
+MVTec AD 2,vial,patchcore,42,1 epoch,140,0.8786395192146301,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-vial-seed42-v20.json
+MVTec AD 2,wallplugs,patchcore,42,1 epoch,150,0.4757407605648041,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-wallplugs-seed42-v20.json
+MVTec AD 2,walnuts,patchcore,42,1 epoch,150,0.8298147916793823,results/external-validation/mvtec-ad-2/patchcore-mvtec-ad2-walnuts-seed42-v20.json

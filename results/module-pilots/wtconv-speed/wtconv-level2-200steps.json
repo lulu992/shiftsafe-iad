@@ -1,0 +1,60 @@
+{
+  "artifact_type": "functional_test",
+  "status": "complete",
+  "run_id": "efficientad-s-wtconv_conv3-metal_parts-seed4242-v10-qval",
+  "started_at": "2026-07-18T17:33:57.190821+00:00",
+  "command": "/workspace/ShiftSafe-IAD/scripts/run_efficientad_baseline.py --category metal_parts --shifts 0 --seed 4242 --max-steps 200 --val-split-ratio 0.1 --quantile-split validation --variant wtconv_conv3 --wtconv-kernel-size 5 --wtconv-levels 2 --artifact-type functional_test --output-root /workspace/shiftsafe-runs/module-speed",
+  "worker_hostname": "remote-worker",
+  "pid": 301961,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "anomalib": "2.4.2",
+  "project_commit": null,
+  "project_tree_sha256": "a2421268ccdf8e5714f8688da45a7b9ec708bb7cef947aef799867bb17aef282",
+  "dataset_commit": "82c642b2d18be60f2dab104f8dd4dea1f4ccfacb",
+  "category": "metal_parts",
+  "shifts": [
+    0
+  ],
+  "seed": 4242,
+  "max_steps": 200,
+  "model_size": "small",
+  "variant": "wtconv_conv3",
+  "crossnorm_probability": null,
+  "wtconv": {
+    "insertion": "student.conv3_postconv_residual",
+    "kernel_size": 5,
+    "levels": 2,
+    "wavelet": "db1",
+    "residual_scale_initial": 0.0
+  },
+  "val_split_mode": "from_train",
+  "val_split_ratio": 0.1,
+  "quantile_split": "validation",
+  "precision": "32-true",
+  "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1",
+  "scores_file_score_space": "raw_pre_postprocessor_pred_score",
+  "protocol_note": "70,000 optimization steps. Pilot replication uses a held-out 10% normal split for map quantiles; comparison-ready runs use 80% train / 20% independent calibration and calculate map quantiles on the training split.",
+  "results": [
+    {
+      "shift": 0,
+      "test_seconds": 20.189,
+      "num_images": 171,
+      "metrics": [
+        {
+          "image_AUROC": 0.795098066329956,
+          "pixel_AUROC": 0.9344480037689209,
+          "pixel_AUPRO": 0.8433603644371033
+        }
+      ],
+      "scores_file": "/workspace/shiftsafe-runs/module-speed/efficientad-s-wtconv_conv3-metal_parts-seed4242-v10-qval/scores/shift-0.jsonl"
+    }
+  ],
+  "completed_at": "2026-07-18T17:34:58.440919+00:00",
+  "elapsed_seconds": 61.25,
+  "training_seconds": 28.486,
+  "quantile_seconds": 12.231,
+  "peak_memory_mib": 466.39,
+  "checkpoint": "/workspace/shiftsafe-runs/module-speed/efficientad-s-wtconv_conv3-metal_parts-seed4242-v10-qval/checkpoints/final.ckpt"
+}

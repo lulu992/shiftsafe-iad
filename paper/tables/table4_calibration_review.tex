@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\caption{Operating points of five decision rules on the named RobustAD target shifts. Auto is the percentage of target images decided automatically, and the review rate is 100 minus Auto; FAR is the percentage of all target-normal images falsely flagged; Esc. (escape) is the percentage of all target-anomalous images released as normal. Values are macro-averaged over shifts and then over five seeds, so they differ slightly from the pooled counts of Figure~\ref{fig:review-failure-map} and section~\ref{sec:boundary} (for example 0.2\% here against 12 of 5,000 EfficientAD-S metal-part images, 0.24\%, pooled). Resolution-mask rows review only queries whose ordinary or weighted threshold is infinite; ``+ gates'' rows also review every query that fails the global ESS or the local support gate, and the deterministic one is the strict route of section~\ref{sec:boundary}. Randomized rules average 256 Monte Carlo draws. FAR$|$A and Esc.$|$A are the conditional rates among the automatically decided normal and anomalous images, pooled over seeds and shifts. A dash marks full review: no image is decided automatically, so no automatic error can occur, or an automatic subset without images of that class.}
+\label{tab:calibration-review}
+\begin{tabular}{@{}ll rrrrr rrrrr@{}}
+\toprule
+ & & \multicolumn{5}{c}{EfficientAD-S} & \multicolumn{5}{c}{PatchCore} \\
+\cmidrule(lr){3-7}\cmidrule(l){8-12}
+Category & Decision rule & Auto & FAR & Esc. & FAR & Esc. & Auto & FAR & Esc. & FAR & Esc. \\
+ & & & & & $|$A & $|$A & & & & $|$A & $|$A \\
+\midrule
+Metal parts & Ordinary, resolution mask & 5.6 & 1.6 & 1.2 & 22.9 & 31.8 & 3.5 & 0.1 & 1.2 & 2.6 & 50.9 \\
+ & Weighted, resolution mask & 5.6 & 2.1 & 0.9 & 29.7 & 25.0 & 3.5 & 0.6 & 0.8 & 14.3 & 34.5 \\
+ & Weighted, resolution + gates & 0.2 & 0.1 & 0.0 & 28.6 & 0.0 & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, randomized & 100.0 & 8.9 & 89.5 & 9.6 & 88.5 & 100.0 & 5.1 & 91.4 & 5.0 & 90.7 \\
+ & Weighted, randomized + gates & 25.3 & 1.6 & 21.7 & 6.0 & 93.0 & 20.1 & 0.6 & 17.8 & 2.8 & 95.0 \\
+\addlinespace
+PCB & Ordinary, resolution mask & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, resolution mask & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, resolution + gates & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, randomized & 100.0 & 5.4 & 94.6 & 5.4 & 94.6 & 100.0 & 5.4 & 94.6 & 5.4 & 94.6 \\
+ & Weighted, randomized + gates & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+\addlinespace
+Piled bags & Ordinary, resolution mask & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, resolution mask & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, resolution + gates & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+ & Weighted, randomized & 100.0 & 5.5 & 94.6 & 5.5 & 94.6 & 100.0 & 5.5 & 94.6 & 5.5 & 94.6 \\
+ & Weighted, randomized + gates & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash & 0.0 & \textemdash & \textemdash & \textemdash & \textemdash \\
+\bottomrule
+\end{tabular}
+\end{table}

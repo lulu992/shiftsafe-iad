@@ -1,0 +1,1687 @@
+{
+  "artifact_type": "compact_experiment_summary",
+  "detectors": [
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed123-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed123-v20-qtrain",
+      "category": "metal_parts",
+      "seed": 123,
+      "source_image_auroc": 0.7910130620002747,
+      "target_mean_image_auroc": 0.5639583220084509,
+      "target_worst_image_auroc": 0.33416667580604553,
+      "robustad_ard": -0.22705473999182382,
+      "elapsed_seconds": 5146.983,
+      "training_seconds": 5060.08,
+      "quantile_seconds": 40.718,
+      "peak_memory_mib": 955.49,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed2026-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed2026-v20-qtrain",
+      "category": "metal_parts",
+      "seed": 2026,
+      "source_image_auroc": 0.8642157912254333,
+      "target_mean_image_auroc": 0.58624999721845,
+      "target_worst_image_auroc": 0.37062501907348633,
+      "robustad_ard": -0.27796579400698346,
+      "elapsed_seconds": 8254.997,
+      "training_seconds": 8169.359,
+      "quantile_seconds": 41.826,
+      "peak_memory_mib": 955.35,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed42-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed42-v20-qtrain",
+      "category": "metal_parts",
+      "seed": 42,
+      "source_image_auroc": 0.7898692488670349,
+      "target_mean_image_auroc": 0.5853124956289927,
+      "target_worst_image_auroc": 0.33375000953674316,
+      "robustad_ard": -0.2045567532380422,
+      "elapsed_seconds": 10488.216,
+      "training_seconds": 10160.228,
+      "quantile_seconds": 212.627,
+      "peak_memory_mib": 955.31,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed7-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed7-v20-qtrain",
+      "category": "metal_parts",
+      "seed": 7,
+      "source_image_auroc": 0.8488561511039734,
+      "target_mean_image_auroc": 0.5561979214350382,
+      "target_worst_image_auroc": 0.36520832777023315,
+      "robustad_ard": -0.2926582296689351,
+      "elapsed_seconds": 8165.86,
+      "training_seconds": 8072.235,
+      "quantile_seconds": 41.465,
+      "peak_memory_mib": 954.94,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed99-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed99-v20-qtrain",
+      "category": "metal_parts",
+      "seed": 99,
+      "source_image_auroc": 0.8287582397460938,
+      "target_mean_image_auroc": 0.5768402765194575,
+      "target_worst_image_auroc": 0.32500001788139343,
+      "robustad_ard": -0.25191796322663623,
+      "elapsed_seconds": 7986.082,
+      "training_seconds": 7885.925,
+      "quantile_seconds": 47.399,
+      "peak_memory_mib": 955.43,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed123-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed123-v20-qtrain",
+      "category": "pcb",
+      "seed": 123,
+      "source_image_auroc": 0.9998888969421387,
+      "target_mean_image_auroc": 0.6343287169933319,
+      "target_worst_image_auroc": 0.44115743041038513,
+      "robustad_ard": -0.36556017994880674,
+      "elapsed_seconds": 14783.271,
+      "training_seconds": 14622.892,
+      "quantile_seconds": 90.151,
+      "peak_memory_mib": 988.8,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed2026-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed2026-v20-qtrain",
+      "category": "pcb",
+      "seed": 2026,
+      "source_image_auroc": 1.0,
+      "target_mean_image_auroc": 0.6460254609584808,
+      "target_worst_image_auroc": 0.4471759498119354,
+      "robustad_ard": -0.35397453904151915,
+      "elapsed_seconds": 8283.919,
+      "training_seconds": 8173.968,
+      "quantile_seconds": 43.985,
+      "peak_memory_mib": 986.81,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed42-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed42-v20-qtrain",
+      "category": "pcb",
+      "seed": 42,
+      "source_image_auroc": 1.0,
+      "target_mean_image_auroc": 0.7219930589199066,
+      "target_worst_image_auroc": 0.41902777552604675,
+      "robustad_ard": -0.2780069410800934,
+      "elapsed_seconds": 12647.478,
+      "training_seconds": 12243.07,
+      "quantile_seconds": 263.708,
+      "peak_memory_mib": 985.92,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed7-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed7-v20-qtrain",
+      "category": "pcb",
+      "seed": 7,
+      "source_image_auroc": 1.0,
+      "target_mean_image_auroc": 0.6153958022594452,
+      "target_worst_image_auroc": 0.4156944453716278,
+      "robustad_ard": -0.3846041977405548,
+      "elapsed_seconds": 8065.753,
+      "training_seconds": 7958.161,
+      "quantile_seconds": 44.436,
+      "peak_memory_mib": 985.9,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed99-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed99-v20-qtrain",
+      "category": "pcb",
+      "seed": 99,
+      "source_image_auroc": 0.9998888969421387,
+      "target_mean_image_auroc": 0.66787269115448,
+      "target_worst_image_auroc": 0.44925928115844727,
+      "robustad_ard": -0.33201620578765867,
+      "elapsed_seconds": 8048.593,
+      "training_seconds": 7944.474,
+      "quantile_seconds": 45.286,
+      "peak_memory_mib": 986.49,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed123-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed123-v20-qtrain",
+      "category": "piled_bags",
+      "seed": 123,
+      "source_image_auroc": 0.9985555410385132,
+      "target_mean_image_auroc": 0.5271388947963714,
+      "target_worst_image_auroc": 0.44837963581085205,
+      "robustad_ard": -0.47141664624214175,
+      "elapsed_seconds": 12678.352,
+      "training_seconds": 12254.195,
+      "quantile_seconds": 347.153,
+      "peak_memory_mib": 385.68,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed2026-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed2026-v20-qtrain",
+      "category": "piled_bags",
+      "seed": 2026,
+      "source_image_auroc": 1.0,
+      "target_mean_image_auroc": 0.5366365790367127,
+      "target_worst_image_auroc": 0.47995370626449585,
+      "robustad_ard": -0.46336342096328736,
+      "elapsed_seconds": 8281.028,
+      "training_seconds": 8153.059,
+      "quantile_seconds": 44.574,
+      "peak_memory_mib": 385.68,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed42-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed42-v20-qtrain",
+      "category": "piled_bags",
+      "seed": 42,
+      "source_image_auroc": 0.9991111159324646,
+      "target_mean_image_auroc": 0.5359259307384491,
+      "target_worst_image_auroc": 0.451296329498291,
+      "robustad_ard": -0.4631851851940155,
+      "elapsed_seconds": 5208.067,
+      "training_seconds": 5087.079,
+      "quantile_seconds": 42.324,
+      "peak_memory_mib": 385.68,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed7-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed7-v20-qtrain",
+      "category": "piled_bags",
+      "seed": 7,
+      "source_image_auroc": 0.9997777938842773,
+      "target_mean_image_auroc": 0.527928251028061,
+      "target_worst_image_auroc": 0.45597222447395325,
+      "robustad_ard": -0.47184954285621644,
+      "elapsed_seconds": 8084.523,
+      "training_seconds": 7964.432,
+      "quantile_seconds": 46.49,
+      "peak_memory_mib": 385.68,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed99-v20-qtrain/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed99-v20-qtrain",
+      "category": "piled_bags",
+      "seed": 99,
+      "source_image_auroc": 0.9995555877685547,
+      "target_mean_image_auroc": 0.5251550853252411,
+      "target_worst_image_auroc": 0.43111109733581543,
+      "robustad_ard": -0.4744005024433136,
+      "elapsed_seconds": 8096.494,
+      "training_seconds": 7958.864,
+      "quantile_seconds": 49.0,
+      "peak_memory_mib": 385.68,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed123-v20/result.json",
+      "run_id": "patchcore-metal_parts-seed123-v20",
+      "category": "metal_parts",
+      "seed": 123,
+      "source_image_auroc": 0.875,
+      "target_mean_image_auroc": 0.7410416801770529,
+      "target_worst_image_auroc": 0.4508333206176758,
+      "robustad_ard": -0.15112847089767456,
+      "elapsed_seconds": 136.858,
+      "training_seconds": 19.527,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed2026-v20/result.json",
+      "run_id": "patchcore-metal_parts-seed2026-v20",
+      "category": "metal_parts",
+      "seed": 2026,
+      "source_image_auroc": 0.8830065727233887,
+      "target_mean_image_auroc": 0.7314236164093018,
+      "target_worst_image_auroc": 0.41083332896232605,
+      "robustad_ard": -0.16797898213068643,
+      "elapsed_seconds": 134.509,
+      "training_seconds": 18.521,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed42-v20/result.json",
+      "run_id": "patchcore-metal_parts-seed42-v20",
+      "category": "metal_parts",
+      "seed": 42,
+      "source_image_auroc": 0.8684641122817993,
+      "target_mean_image_auroc": 0.730694442987442,
+      "target_worst_image_auroc": 0.38499999046325684,
+      "robustad_ard": -0.15820775429407755,
+      "elapsed_seconds": 137.051,
+      "training_seconds": 19.434,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed7-v20/result.json",
+      "run_id": "patchcore-metal_parts-seed7-v20",
+      "category": "metal_parts",
+      "seed": 7,
+      "source_image_auroc": 0.8741830587387085,
+      "target_mean_image_auroc": 0.7365625003973643,
+      "target_worst_image_auroc": 0.4491666555404663,
+      "robustad_ard": -0.1572651465733846,
+      "elapsed_seconds": 133.842,
+      "training_seconds": 18.126,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed99-v20/result.json",
+      "run_id": "patchcore-metal_parts-seed99-v20",
+      "category": "metal_parts",
+      "seed": 99,
+      "source_image_auroc": 0.8790849447250366,
+      "target_mean_image_auroc": 0.7394270896911621,
+      "target_worst_image_auroc": 0.4633333683013916,
+      "robustad_ard": -0.15662580728530884,
+      "elapsed_seconds": 87.52,
+      "training_seconds": 18.063,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed123-v20/result.json",
+      "run_id": "patchcore-pcb-seed123-v20",
+      "category": "pcb",
+      "seed": 123,
+      "source_image_auroc": 0.992555558681488,
+      "target_mean_image_auroc": 0.5322962820529937,
+      "target_worst_image_auroc": 0.43770831823349,
+      "robustad_ard": -0.46025927662849425,
+      "elapsed_seconds": 140.186,
+      "training_seconds": 21.421,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed2026-v20/result.json",
+      "run_id": "patchcore-pcb-seed2026-v20",
+      "category": "pcb",
+      "seed": 2026,
+      "source_image_auroc": 0.9918889403343201,
+      "target_mean_image_auroc": 0.5577268540859223,
+      "target_worst_image_auroc": 0.4285416603088379,
+      "robustad_ard": -0.4341620862483978,
+      "elapsed_seconds": 139.163,
+      "training_seconds": 20.807,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed42-v20/result.json",
+      "run_id": "patchcore-pcb-seed42-v20",
+      "category": "pcb",
+      "seed": 42,
+      "source_image_auroc": 0.992111086845398,
+      "target_mean_image_auroc": 0.5547129571437835,
+      "target_worst_image_auroc": 0.4077083468437195,
+      "robustad_ard": -0.4373981297016144,
+      "elapsed_seconds": 138.576,
+      "training_seconds": 20.722,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed7-v20/result.json",
+      "run_id": "patchcore-pcb-seed7-v20",
+      "category": "pcb",
+      "seed": 7,
+      "source_image_auroc": 0.9918888807296753,
+      "target_mean_image_auroc": 0.5289120137691498,
+      "target_worst_image_auroc": 0.4312499761581421,
+      "robustad_ard": -0.46297686696052553,
+      "elapsed_seconds": 138.212,
+      "training_seconds": 20.642,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed99-v20/result.json",
+      "run_id": "patchcore-pcb-seed99-v20",
+      "category": "pcb",
+      "seed": 99,
+      "source_image_auroc": 0.9926666617393494,
+      "target_mean_image_auroc": 0.5416203737258911,
+      "target_worst_image_auroc": 0.4266666769981384,
+      "robustad_ard": -0.45104628801345825,
+      "elapsed_seconds": 88.483,
+      "training_seconds": 18.579,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed123-v20/result.json",
+      "run_id": "patchcore-piled_bags-seed123-v20",
+      "category": "piled_bags",
+      "seed": 123,
+      "source_image_auroc": 0.9848888516426086,
+      "target_mean_image_auroc": 0.7566851854324341,
+      "target_worst_image_auroc": 0.565740704536438,
+      "robustad_ard": -0.22820366621017457,
+      "elapsed_seconds": 121.399,
+      "training_seconds": 23.361,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed2026-v20/result.json",
+      "run_id": "patchcore-piled_bags-seed2026-v20",
+      "category": "piled_bags",
+      "seed": 2026,
+      "source_image_auroc": 0.9864444732666016,
+      "target_mean_image_auroc": 0.7640138626098633,
+      "target_worst_image_auroc": 0.5630323886871338,
+      "robustad_ard": -0.22243061065673828,
+      "elapsed_seconds": 115.143,
+      "training_seconds": 21.699,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed42-v20/result.json",
+      "run_id": "patchcore-piled_bags-seed42-v20",
+      "category": "piled_bags",
+      "seed": 42,
+      "source_image_auroc": 0.9825555086135864,
+      "target_mean_image_auroc": 0.7549814820289612,
+      "target_worst_image_auroc": 0.5603703260421753,
+      "robustad_ard": -0.22757402658462525,
+      "elapsed_seconds": 119.236,
+      "training_seconds": 23.143,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed7-v20/result.json",
+      "run_id": "patchcore-piled_bags-seed7-v20",
+      "category": "piled_bags",
+      "seed": 7,
+      "source_image_auroc": 0.9844443798065186,
+      "target_mean_image_auroc": 0.769402801990509,
+      "target_worst_image_auroc": 0.5623842477798462,
+      "robustad_ard": -0.21504157781600952,
+      "elapsed_seconds": 118.995,
+      "training_seconds": 23.407,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed99-v20/result.json",
+      "run_id": "patchcore-piled_bags-seed99-v20",
+      "category": "piled_bags",
+      "seed": 99,
+      "source_image_auroc": 0.9875555038452148,
+      "target_mean_image_auroc": 0.7574259161949157,
+      "target_worst_image_auroc": 0.5633333325386047,
+      "robustad_ard": -0.23012958765029906,
+      "elapsed_seconds": 88.764,
+      "training_seconds": 21.394,
+      "quantile_seconds": null,
+      "peak_memory_mib": 1825.03,
+      "reported_metric_score_space": "anomalib_postprocessed_clipped_0_1"
+    }
+  ],
+  "calibration": [
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed123-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed123-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.04916666666666667,
+        "review_rate": 0.9508333333333333,
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": 0.014583333333333334,
+        "coverage_gap_review_as_safe": 0.04444444444444449
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.04916666666666667,
+        "review_rate": 0.9508333333333333,
+        "false_alarm_rate_total_normal": 0.011111111111111112,
+        "miss_rate_total_anomalous": 0.010416666666666666,
+        "coverage_gap_review_as_safe": 0.03888888888888894
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": -0.0041666666666666675
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.8581608072916667,
+          "false_alarm_rate_total_normal": 0.812744140625,
+          "miss_rate_total_anomalous": 0.07371419270833333
+        },
+        "weighted": {
+          "flag_rate": 0.07767252604166668,
+          "false_alarm_rate_total_normal": 0.06922743055555555,
+          "miss_rate_total_anomalous": 0.9096598307291667
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.7435167100694444,
+          "miss_rate_total_anomalous": 0.8359456380208333
+        },
+        "matched_ess_support_automatic_coverage": 0.3166666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed2026-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed2026-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.04916666666666667,
+        "review_rate": 0.9508333333333333,
+        "false_alarm_rate_total_normal": 0.015277777777777779,
+        "miss_rate_total_anomalous": 0.00625,
+        "coverage_gap_review_as_safe": 0.034722222222222265
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.04916666666666667,
+        "review_rate": 0.9508333333333333,
+        "false_alarm_rate_total_normal": 0.016666666666666666,
+        "miss_rate_total_anomalous": 0.00625,
+        "coverage_gap_review_as_safe": 0.03333333333333338
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0013888888888888874,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.879775390625,
+          "false_alarm_rate_total_normal": 0.8262152777777778,
+          "miss_rate_total_anomalous": 0.03988444010416666
+        },
+        "weighted": {
+          "flag_rate": 0.09089843750000001,
+          "false_alarm_rate_total_normal": 0.08215603298611111,
+          "miss_rate_total_anomalous": 0.8959879557291666
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.7440592447916667,
+          "miss_rate_total_anomalous": 0.8561035156249999
+        },
+        "matched_ess_support_automatic_coverage": 0.3166666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed42-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed42-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.06666666666666667,
+        "review_rate": 0.9333333333333333,
+        "false_alarm_rate_total_normal": 0.02361111111111111,
+        "miss_rate_total_anomalous": 0.012499999999999999,
+        "coverage_gap_review_as_safe": 0.026388888888888924
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.06666666666666667,
+        "review_rate": 0.9333333333333333,
+        "false_alarm_rate_total_normal": 0.0375,
+        "miss_rate_total_anomalous": 0.004166666666666667,
+        "coverage_gap_review_as_safe": 0.012500000000000048
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.013888888888888888,
+        "miss_rate_total_anomalous": -0.008333333333333331
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.932568359375,
+          "false_alarm_rate_total_normal": 0.9028754340277778,
+          "miss_rate_total_anomalous": 0.022892252604166666
+        },
+        "weighted": {
+          "flag_rate": 0.12554036458333334,
+          "false_alarm_rate_total_normal": 0.11885308159722222,
+          "miss_rate_total_anomalous": 0.8644287109375
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.7840223524305556,
+          "miss_rate_total_anomalous": 0.8415364583333332
+        },
+        "matched_ess_support_automatic_coverage": 0.3166666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed7-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed7-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.050833333333333335,
+        "review_rate": 0.9491666666666667,
+        "false_alarm_rate_total_normal": 0.024999999999999998,
+        "miss_rate_total_anomalous": 0.008333333333333333,
+        "coverage_gap_review_as_safe": 0.02500000000000004
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.050833333333333335,
+        "review_rate": 0.9491666666666667,
+        "false_alarm_rate_total_normal": 0.02638888888888889,
+        "miss_rate_total_anomalous": 0.008333333333333333,
+        "coverage_gap_review_as_safe": 0.023611111111111156
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.001388888888888891,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9108691406249999,
+          "false_alarm_rate_total_normal": 0.8756890190972223,
+          "miss_rate_total_anomalous": 0.036360677083333334
+        },
+        "weighted": {
+          "flag_rate": 0.10291341145833334,
+          "false_alarm_rate_total_normal": 0.10067816840277778,
+          "miss_rate_total_anomalous": 0.8937337239583333
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.7750108506944445,
+          "miss_rate_total_anomalous": 0.8573730468749999
+        },
+        "matched_ess_support_automatic_coverage": 0.3166666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-metal_parts-seed99-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-metal_parts-seed99-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.065,
+        "review_rate": 0.935,
+        "false_alarm_rate_total_normal": 0.009722222222222222,
+        "miss_rate_total_anomalous": 0.016666666666666666,
+        "coverage_gap_review_as_safe": 0.04027777777777782
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.065,
+        "review_rate": 0.935,
+        "false_alarm_rate_total_normal": 0.011111111111111112,
+        "miss_rate_total_anomalous": 0.016666666666666666,
+        "coverage_gap_review_as_safe": 0.03888888888888894
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0013888888888888892,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.8544401041666666,
+          "false_alarm_rate_total_normal": 0.804443359375,
+          "miss_rate_total_anomalous": 0.07056477864583333
+        },
+        "weighted": {
+          "flag_rate": 0.07968098958333333,
+          "false_alarm_rate_total_normal": 0.07310655381944445,
+          "miss_rate_total_anomalous": 0.9104573567708333
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.7313368055555556,
+          "miss_rate_total_anomalous": 0.839892578125
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed123-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed123-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05454613095238095,
+          "false_alarm_rate_total_normal": 0.054775390624999996,
+          "miss_rate_total_anomalous": 0.9457769097222222
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945224609375,
+          "miss_rate_total_anomalous": 0.9457769097222222
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed2026-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed2026-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.0541344246031746,
+          "false_alarm_rate_total_normal": 0.054111328125000004,
+          "miss_rate_total_anomalous": 0.9457986111111111
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945888671875,
+          "miss_rate_total_anomalous": 0.9457986111111111
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed42-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed42-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05457837301587302,
+          "false_alarm_rate_total_normal": 0.054580078125,
+          "miss_rate_total_anomalous": 0.9455425347222222
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945419921875,
+          "miss_rate_total_anomalous": 0.9455425347222222
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed7-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed7-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05393291170634921,
+          "false_alarm_rate_total_normal": 0.05413411458333334,
+          "miss_rate_total_anomalous": 0.9463411458333333
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9458658854166666,
+          "miss_rate_total_anomalous": 0.9463411458333333
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-pcb-seed99-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-pcb-seed99-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05380766369047619,
+          "false_alarm_rate_total_normal": 0.053616536458333336,
+          "miss_rate_total_anomalous": 0.9458420138888888
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9463834635416667,
+          "miss_rate_total_anomalous": 0.9458420138888888
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed123-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed123-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05506138392857143,
+          "false_alarm_rate_total_normal": 0.055393880208333336,
+          "miss_rate_total_anomalous": 0.9453819444444445
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9446061197916666,
+          "miss_rate_total_anomalous": 0.9453819444444445
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed2026-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed2026-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05440104166666667,
+          "false_alarm_rate_total_normal": 0.05455403645833334,
+          "miss_rate_total_anomalous": 0.9458029513888889
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9454459635416667,
+          "miss_rate_total_anomalous": 0.9458029513888889
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed42-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed42-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05458333333333333,
+          "false_alarm_rate_total_normal": 0.05436848958333333,
+          "miss_rate_total_anomalous": 0.9451302083333334
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9456315104166667,
+          "miss_rate_total_anomalous": 0.9451302083333334
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed7-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed7-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.054332217261904764,
+          "false_alarm_rate_total_normal": 0.054560546875,
+          "miss_rate_total_anomalous": 0.9459722222222223
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945439453125,
+          "miss_rate_total_anomalous": 0.9459722222222223
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/efficientad-s-baseline-piled_bags-seed99-v20-qtrain/shiftsafe/mixed/result.json",
+      "run_id": "efficientad-s-baseline-piled_bags-seed99-v20-qtrain",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05404575892857143,
+          "false_alarm_rate_total_normal": 0.05435546875,
+          "miss_rate_total_anomalous": 0.9463671875
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.94564453125,
+          "miss_rate_total_anomalous": 0.9463671875
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed123-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-metal_parts-seed123-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.03916666666666667,
+        "review_rate": 0.9608333333333333,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.010416666666666666,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.03916666666666667,
+        "review_rate": 0.9608333333333333,
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": 0.004166666666666667,
+        "coverage_gap_review_as_safe": 0.04444444444444449
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": -0.0062499999999999995
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.6384863281250001,
+          "false_alarm_rate_total_normal": 0.4947428385416667,
+          "miss_rate_total_anomalous": 0.1458984375
+        },
+        "weighted": {
+          "flag_rate": 0.07399414062500001,
+          "false_alarm_rate_total_normal": 0.056304253472222225,
+          "miss_rate_total_anomalous": 0.8994710286458334
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.43843858506944444,
+          "miss_rate_total_anomalous": 0.7535725911458334
+        },
+        "matched_ess_support_automatic_coverage": 0.2991666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed2026-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-metal_parts-seed2026-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.029166666666666667,
+        "review_rate": 0.9708333333333333,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0125,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.029166666666666667,
+        "review_rate": 0.9708333333333333,
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": 0.008333333333333333,
+        "coverage_gap_review_as_safe": 0.04444444444444449
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.005555555555555556,
+        "miss_rate_total_anomalous": -0.0041666666666666675
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.6145963541666666,
+          "false_alarm_rate_total_normal": 0.4701931423611111,
+          "miss_rate_total_anomalous": 0.16879882812500002
+        },
+        "weighted": {
+          "flag_rate": 0.05975911458333334,
+          "false_alarm_rate_total_normal": 0.04977213541666667,
+          "miss_rate_total_anomalous": 0.9252604166666666
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.4204210069444444,
+          "miss_rate_total_anomalous": 0.7564615885416666
+        },
+        "matched_ess_support_automatic_coverage": 0.13500000000000006
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed42-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-metal_parts-seed42-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0425,
+        "review_rate": 0.9575,
+        "false_alarm_rate_total_normal": 0.002777777777777778,
+        "miss_rate_total_anomalous": 0.014583333333333334,
+        "coverage_gap_review_as_safe": 0.047222222222222276
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0425,
+        "review_rate": 0.9575,
+        "false_alarm_rate_total_normal": 0.004166666666666667,
+        "miss_rate_total_anomalous": 0.014583333333333334,
+        "coverage_gap_review_as_safe": 0.04583333333333337
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0013888888888888887,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.630634765625,
+          "false_alarm_rate_total_normal": 0.48553602430555554,
+          "miss_rate_total_anomalous": 0.15171712239583332
+        },
+        "weighted": {
+          "flag_rate": 0.05979817708333334,
+          "false_alarm_rate_total_normal": 0.04366861979166667,
+          "miss_rate_total_anomalous": 0.9160074869791667
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.44186740451388884,
+          "miss_rate_total_anomalous": 0.7642903645833333
+        },
+        "matched_ess_support_automatic_coverage": 0.13500000000000006
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed7-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-metal_parts-seed7-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.035,
+        "review_rate": 0.965,
+        "false_alarm_rate_total_normal": 0.001388888888888889,
+        "miss_rate_total_anomalous": 0.008333333333333333,
+        "coverage_gap_review_as_safe": 0.04861111111111116
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.035,
+        "review_rate": 0.965,
+        "false_alarm_rate_total_normal": 0.0125,
+        "miss_rate_total_anomalous": 0.004166666666666667,
+        "coverage_gap_review_as_safe": 0.037500000000000054
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.011111111111111112,
+        "miss_rate_total_anomalous": -0.004166666666666667
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.6153971354166666,
+          "false_alarm_rate_total_normal": 0.46834852430555557,
+          "miss_rate_total_anomalous": 0.16402994791666667
+        },
+        "weighted": {
+          "flag_rate": 0.07426432291666668,
+          "false_alarm_rate_total_normal": 0.06171875,
+          "miss_rate_total_anomalous": 0.9069173177083333
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.4066297743055556,
+          "miss_rate_total_anomalous": 0.7428873697916666
+        },
+        "matched_ess_support_automatic_coverage": 0.2991666666666667
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-metal_parts-seed99-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-metal_parts-seed99-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 6,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.028333333333333335,
+        "review_rate": 0.9716666666666667,
+        "false_alarm_rate_total_normal": 0.001388888888888889,
+        "miss_rate_total_anomalous": 0.0125,
+        "coverage_gap_review_as_safe": 0.04861111111111116
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.028333333333333335,
+        "review_rate": 0.9716666666666667,
+        "false_alarm_rate_total_normal": 0.002777777777777778,
+        "miss_rate_total_anomalous": 0.008333333333333333,
+        "coverage_gap_review_as_safe": 0.047222222222222256
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.001388888888888889,
+        "miss_rate_total_anomalous": -0.0041666666666666675
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.6441438802083334,
+          "false_alarm_rate_total_normal": 0.4991916232638889,
+          "miss_rate_total_anomalous": 0.138427734375
+        },
+        "weighted": {
+          "flag_rate": 0.05793619791666667,
+          "false_alarm_rate_total_normal": 0.04391276041666667,
+          "miss_rate_total_anomalous": 0.9210286458333333
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.4552788628472222,
+          "miss_rate_total_anomalous": 0.7826009114583333
+        },
+        "matched_ess_support_automatic_coverage": 0.13500000000000006
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed123-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-pcb-seed123-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.054559151785714285,
+          "false_alarm_rate_total_normal": 0.054775390624999996,
+          "miss_rate_total_anomalous": 0.9457378472222222
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945224609375,
+          "miss_rate_total_anomalous": 0.9457378472222222
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed2026-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-pcb-seed2026-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9995256696428572,
+          "false_alarm_rate_total_normal": 0.99955078125,
+          "miss_rate_total_anomalous": 0.0005078125000000001
+        },
+        "weighted": {
+          "flag_rate": 0.05411396329365079,
+          "false_alarm_rate_total_normal": 0.054111328125000004,
+          "miss_rate_total_anomalous": 0.9458463541666666
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.945439453125,
+          "miss_rate_total_anomalous": 0.9453385416666666
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed42-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-pcb-seed42-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9904947916666667,
+          "false_alarm_rate_total_normal": 0.9882454427083334,
+          "miss_rate_total_anomalous": 0.0065060763888888885
+        },
+        "weighted": {
+          "flag_rate": 0.05442398313492063,
+          "false_alarm_rate_total_normal": 0.05438151041666667,
+          "miss_rate_total_anomalous": 0.9456206597222222
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9338639322916666,
+          "miss_rate_total_anomalous": 0.9391145833333333
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed7-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-pcb-seed7-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9898046875,
+          "false_alarm_rate_total_normal": 0.9897916666666667,
+          "miss_rate_total_anomalous": 0.010177951388888887
+        },
+        "weighted": {
+          "flag_rate": 0.053825024801587296,
+          "false_alarm_rate_total_normal": 0.054013671875,
+          "miss_rate_total_anomalous": 0.9464236111111111
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9357779947916667,
+          "miss_rate_total_anomalous": 0.9362456597222222
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-pcb-seed99-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-pcb-seed99-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.053816344246031746,
+          "false_alarm_rate_total_normal": 0.053616536458333336,
+          "miss_rate_total_anomalous": 0.9458159722222221
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9463834635416667,
+          "miss_rate_total_anomalous": 0.9458159722222221
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed123-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-piled_bags-seed123-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05506138392857143,
+          "false_alarm_rate_total_normal": 0.055393880208333336,
+          "miss_rate_total_anomalous": 0.9453819444444445
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9446061197916666,
+          "miss_rate_total_anomalous": 0.9453819444444445
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed2026-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-piled_bags-seed2026-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9976711309523809,
+          "false_alarm_rate_total_normal": 0.9959244791666667,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05431547619047619,
+          "false_alarm_rate_total_normal": 0.054404296875,
+          "miss_rate_total_anomalous": 0.9458029513888889
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9415201822916667,
+          "miss_rate_total_anomalous": 0.9458029513888889
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed42-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-piled_bags-seed42-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05458333333333333,
+          "false_alarm_rate_total_normal": 0.05436848958333333,
+          "miss_rate_total_anomalous": 0.9451302083333334
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9456315104166667,
+          "miss_rate_total_anomalous": 0.9451302083333334
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed7-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-piled_bags-seed7-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 1.0,
+          "false_alarm_rate_total_normal": 1.0,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05432849702380953,
+          "false_alarm_rate_total_normal": 0.05455403645833333,
+          "miss_rate_total_anomalous": 0.9459722222222223
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9454459635416667,
+          "miss_rate_total_anomalous": 0.9459722222222223
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    },
+    {
+      "path": "<run-root>/collections/rerun-robustad/patchcore-piled_bags-seed99-v20/shiftsafe/mixed/result.json",
+      "run_id": "patchcore-piled_bags-seed99-v20",
+      "target_pool_mode": "mixed",
+      "target_shift_count": 5,
+      "ordinary_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_matched_resolution": {
+        "automatic_coverage": 0.0,
+        "review_rate": 1.0,
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0,
+        "coverage_gap_review_as_safe": 0.050000000000000044
+      },
+      "weighted_minus_ordinary": {
+        "false_alarm_rate_total_normal": 0.0,
+        "miss_rate_total_anomalous": 0.0
+      },
+      "randomized_conformal_monte_carlo": {
+        "ordinary": {
+          "flag_rate": 0.9983370535714285,
+          "false_alarm_rate_total_normal": 0.99708984375,
+          "miss_rate_total_anomalous": 0.0
+        },
+        "weighted": {
+          "flag_rate": 0.05398623511904762,
+          "false_alarm_rate_total_normal": 0.054251302083333335,
+          "miss_rate_total_anomalous": 0.9463671875
+        },
+        "weighted_minus_ordinary": {
+          "false_alarm_rate_total_normal": -0.9428385416666667,
+          "miss_rate_total_anomalous": 0.9463671875
+        },
+        "matched_ess_support_automatic_coverage": 0.0
+      }
+    }
+  ]
+}

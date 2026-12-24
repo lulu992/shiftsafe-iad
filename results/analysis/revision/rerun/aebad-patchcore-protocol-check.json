@@ -1,0 +1,79 @@
+{
+  "purpose": "AeBAD-S PatchCore protocol check (training-set size x preprocessing)",
+  "command": "scripts/check_aebad_patchcore_protocol.py --dataset-root <data-root>/AeBAD --seed 42 --output <run-root>/aebad-protocol-check-sh/patchcore-seed42-sh.json",
+  "started_at": "2026-10-21T05:21:43.865514+00:00",
+  "host": "<cluster-node>",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "torch": "2.5.1+cu124",
+  "anomalib": "2.4.2",
+  "seed": 42,
+  "backbone": "wide_resnet50_2.tv_in1k",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_sampling_ratio": 0.1,
+  "num_neighbors": 9,
+  "score_space": "anomalib_postprocessed_clipped_0_1 (image_AUROC)",
+  "variants": {
+    "split80_256": {
+      "val_split_mode": "from_train",
+      "center_crop": null,
+      "train_images": 417,
+      "train_seconds": 77.1,
+      "image_AUROC": {
+        "same": 66.12,
+        "background": 70.92,
+        "illumination": 64.55,
+        "view": 63.02,
+        "mean_changed": 66.16
+      }
+    },
+    "full_256": {
+      "val_split_mode": "none",
+      "center_crop": null,
+      "train_images": 521,
+      "train_seconds": 110.7,
+      "image_AUROC": {
+        "same": 66.62,
+        "background": 72.51,
+        "illumination": 65.43,
+        "view": 62.41,
+        "mean_changed": 66.78
+      }
+    },
+    "split80_256crop224": {
+      "val_split_mode": "from_train",
+      "center_crop": [
+        224,
+        224
+      ],
+      "train_images": 417,
+      "train_seconds": 57.1,
+      "image_AUROC": {
+        "same": 66.15,
+        "background": 70.11,
+        "illumination": 66.06,
+        "view": 64.76,
+        "mean_changed": 66.98
+      }
+    },
+    "full_256crop224": {
+      "val_split_mode": "none",
+      "center_crop": [
+        224,
+        224
+      ],
+      "train_images": 521,
+      "train_seconds": 79.8,
+      "image_AUROC": {
+        "same": 67.08,
+        "background": 70.36,
+        "illumination": 66.92,
+        "view": 63.2,
+        "mean_changed": 66.83
+      }
+    }
+  },
+  "completed_at": "2026-10-21T05:36:46.732332+00:00"
+}

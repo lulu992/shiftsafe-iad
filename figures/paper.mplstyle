@@ -1,0 +1,55 @@
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.edgecolor: white
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+savefig.dpi: 600
+
+axes.edgecolor: 4D4D4D
+axes.labelcolor: 1A1A1A
+axes.linewidth: 0.6
+axes.grid: True
+axes.axisbelow: True
+axes.spines.top: False
+axes.spines.right: False
+axes.labelsize: 8
+axes.titlesize: 8
+axes.labelpad: 2.5
+axes.xmargin: 0.02
+axes.ymargin: 0.04
+
+grid.color: E6E6E6
+grid.linewidth: 0.5
+grid.linestyle: -
+grid.alpha: 1.0
+
+font.size: 8
+
+xtick.color: 4D4D4D
+ytick.color: 4D4D4D
+xtick.labelcolor: 1A1A1A
+ytick.labelcolor: 1A1A1A
+xtick.labelsize: 7
+ytick.labelsize: 7
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.pad: 2
+ytick.major.pad: 2
+
+legend.frameon: False
+legend.fontsize: 7
+legend.borderaxespad: 0.2
+legend.handlelength: 1.4
+legend.handletextpad: 0.4
+legend.columnspacing: 1.0
+
+lines.linewidth: 1.2
+lines.markersize: 4
+patch.linewidth: 0.4
+
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none

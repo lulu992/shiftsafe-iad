@@ -1,0 +1,50 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\caption{Controlled synthetic test of the calibration-size requirement, means over 100 replicates. Source embeddings $N(0,I_8)$, target $N(\delta e_1,I_8)$ or the partial-support mixture; AUROC is the Bayes domain-classifier AUROC. Weights: the true density ratio, the true ratio clipped to $[0.05,20]$ and normalized, or the protocol's cross-fitted estimate. $n_{50}$: smallest grid size at which half of the target queries have a finite weighted threshold, observed / predicted by equation~(7) from the 36-image pilot; Err: largest absolute difference between observed and pilot-predicted finite shares over the grid (percentage points). Finite, ESS, Support, Strict: share of queries with a finite threshold, calibration ESS ratio, share inside the support envelope, and strict-route coverage, at $n=36$ and $n=20{,}000$. FAR: false alarms among target-normal queries with a finite threshold at $n=20{,}000$ (nominal 5\%); where few thresholds are finite the rate rests on few images.}
+\label{tab:s-synthetic}
+\begin{tabular}{@{}lrl l r rr rr r rr r@{}}
+\toprule
+ & & & & & \multicolumn{2}{c}{Finite (\%)} & \multicolumn{2}{c}{ESS ratio} & Support & \multicolumn{2}{c}{Strict (\%)} & FAR \\
+\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){11-12}
+Scenario & AUROC & Weights & $n_{50}$ & Err & 36 & 20k & 36 & 20k & 20k (\%) & 36 & 20k & (\%) \\
+\midrule
+$\delta=0.25$ & 0.568 & True & 20 / 20 & 0.5 & 99.1 & 100.0 & 0.94 & 0.939 & 94.8 & 93.9 & 94.8 & 5.0 \\
+ &  & True, clipped & 20 / 20 & 0.5 & 99.1 & 100.0 & 0.94 & 0.939 & 94.8 & 93.9 & 94.8 & 5.0 \\
+ &  & Protocol & 20 / 20 & 0.2 & 95.6 & 100.0 & 0.85 & 0.898 & 94.8 & 90.9 & 94.8 & 5.1 \\
+\addlinespace
+$\delta=0.5$ & 0.638 & True & 36 / 36 & 0.3 & 83.6 & 100.0 & 0.80 & 0.779 & 94.1 & 79.5 & 94.1 & 5.0 \\
+ &  & True, clipped & 36 / 36 & 0.3 & 83.6 & 100.0 & 0.80 & 0.779 & 94.1 & 79.5 & 94.1 & 5.0 \\
+ &  & Protocol & 36 / 36 & 0.4 & 82.3 & 100.0 & 0.71 & 0.742 & 94.1 & 78.3 & 94.1 & 5.0 \\
+\addlinespace
+$\delta=1$ & 0.760 & True & 36 / 36 & 1.2 & 54.0 & 100.0 & 0.47 & 0.367 & 91.5 & 45.0 & 90.6 & 5.0 \\
+ &  & True, clipped & 36 / 36 & 1.2 & 54.0 & 100.0 & 0.47 & 0.379 & 91.5 & 45.0 & 91.5 & 5.1 \\
+ &  & Protocol & 36 / 36 & 1.1 & 56.9 & 100.0 & 0.42 & 0.377 & 91.5 & 40.4 & 88.8 & 5.2 \\
+\addlinespace
+$\delta=1.5$ & 0.855 & True & 72 / 72 & 1.6 & 35.9 & 100.0 & 0.25 & 0.114 & 86.0 & 8.8 & 0.0 & 4.9 \\
+ &  & True, clipped & 72 / 72 & 1.7 & 35.6 & 100.0 & 0.26 & 0.184 & 86.0 & 8.8 & 0.0 & 5.8 \\
+ &  & Protocol & 72 / 72 & 1.8 & 38.3 & 100.0 & 0.24 & 0.186 & 86.0 & 8.0 & 0.0 & 5.9 \\
+\addlinespace
+$\delta=2$ & 0.922 & True & 300 / 300 & 5.3 & 20.6 & 99.4 & 0.19 & 0.028 & 76.9 & 1.2 & 0.0 & 4.9 \\
+ &  & True, clipped & 300 / 300 & 14.7 & 20.0 & 100.0 & 0.20 & 0.111 & 76.9 & 1.6 & 0.0 & 8.0 \\
+ &  & Protocol & 300 / 300 & 13.0 & 22.2 & 100.0 & 0.19 & 0.112 & 76.9 & 2.0 & 0.0 & 8.2 \\
+\addlinespace
+$\delta=3$ & 0.983 & True & 2,500 / 5,000 & 12.7 & 6.4 & 78.9 & 0.11 & 0.003 & 48.4 & 0.0 & 0.0 & 4.7 \\
+ &  & True, clipped & 1,200 / 1,200 & 34.7 & 5.6 & 100.0 & 0.15 & 0.049 & 48.4 & 0.2 & 0.0 & 14.4 \\
+ &  & Protocol & 1,200 / 1,200 & 29.3 & 5.4 & 100.0 & 0.17 & 0.051 & 48.4 & 0.1 & 0.0 & 14.8 \\
+\addlinespace
+$\delta=4$ & 0.998 & True & --- / --- & 14.7 & 1.3 & 35.8 & 0.07 & 0.001 & 18.8 & 0.0 & 0.0 & 5.5 \\
+ &  & True, clipped & 2,500 / 5,000 & 58.0 & 1.2 & 100.0 & 0.30 & 0.023 & 18.8 & 0.2 & 0.0 & 24.5 \\
+ &  & Protocol & 2,500 / 2,500 & 44.6 & 0.8 & 100.0 & 0.24 & 0.025 & 18.8 & 0.1 & 0.0 & 24.9 \\
+\addlinespace
+$\delta=6$ & 1.000 & True & --- / --- & 0.8 & 0.0 & 1.1 & 0.05 & 0.000 & 0.3 & 0.0 & 0.0 & 12.3 \\
+ &  & True, clipped & 7,600 / 7,600 & 8.9 & 0.0 & 100.0 & 0.88 & 0.031 & 0.3 & 0.0 & 0.0 & 65.8 \\
+ &  & Protocol & 7,600 / 7,600 & 7.0 & 0.0 & 100.0 & 0.66 & 0.027 & 0.3 & 0.0 & 0.0 & 61.0 \\
+\addlinespace
+Partial support & 0.747 & True & 36 / 36 & 0.4 & 59.1 & 71.3 & 0.79 & 0.328 & 65.9 & 56.4 & 29.0 & 4.7 \\
+ &  & True, clipped & 36 / 36 & 5.1 & 59.1 & 100.0 & 0.79 & 0.713 & 65.9 & 56.4 & 65.9 & 29.2 \\
+ &  & Protocol & 36 / 36 & 5.5 & 57.8 & 100.0 & 0.64 & 0.362 & 65.9 & 54.8 & 64.6 & 24.3 \\
+\bottomrule
+\end{tabular}
+\end{table}

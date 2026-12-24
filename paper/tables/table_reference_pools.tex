@@ -1,0 +1,34 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Target-reference pools for every named RobustAD condition. The mixed pool is the whole unlabeled target batch; the score-trimmed pool keeps the lowest-scoring half, so its anomalous share depends on the detector (mean over 5 seeds); the diagnostic oracle-normal pool consists of the target-normal images counted in the third column. Every run calibrates on 36 source-normal images. The prospective split uses a random half of each batch as the reference pool.}
+\label{tab:reference-pools}
+\begin{tabular}{@{}ll rr rrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Mixed pool} & \multicolumn{3}{c}{Score-trimmed pool} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-7}
+Category & Condition & Images & Anom.\ (\%) & Images & \multicolumn{2}{c}{Anom.\ (\%)} \\
+ & & (normal/anom.) & & & EfficientAD-S & PatchCore \\
+\midrule
+Metal parts & Ambient light & 200 (120/80) & 40.0 & 100 & 23.2 & 7.2 \\
+ & Position & 200 (120/80) & 40.0 & 100 & 35.8 & 12.2 \\
+ & Rotation & 200 (120/80) & 40.0 & 100 & 17.4 & 10.4 \\
+ & Scale & 200 (120/80) & 40.0 & 100 & 50.0 & 26.8 \\
+ & Background 1 & 100 (60/40) & 40.0 & 50 & 60.0 & 47.2 \\
+ & Background 2 & 100 (60/40) & 40.0 & 50 & 30.0 & 38.0 \\
+\addlinespace
+PCB & Lighting & 210 (120/90) & 42.9 & 105 & 50.5 & 38.7 \\
+ & White balance & 180 (120/60) & 33.3 & 90 & 24.7 & 22.9 \\
+ & Rotation & 140 (80/60) & 42.9 & 70 & 20.9 & 49.4 \\
+ & Position & 140 (80/60) & 42.9 & 70 & 22.6 & 36.6 \\
+ & Shadow & 140 (80/60) & 42.9 & 70 & 26.3 & 47.7 \\
+\addlinespace
+Piled bags & Lighting & 210 (120/90) & 42.9 & 105 & 46.3 & 10.5 \\
+ & Background & 420 (240/180) & 42.9 & 210 & 42.3 & 36.6 \\
+ & Position, rotation & 210 (120/90) & 42.9 & 105 & 45.1 & 25.5 \\
+ & Scale & 210 (120/90) & 42.9 & 105 & 38.7 & 21.3 \\
+ & Shadow & 210 (120/90) & 42.9 & 105 & 34.7 & 29.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
